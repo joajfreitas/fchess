@@ -33,7 +33,7 @@ impl MoveGenSuites {
         use fchess::Move;
         use fchess::Square;
         use fchess::Board;
-        use fchess::MoveGenerator;
+        use fchess::MoveGen;
         use fchess::MoveSet;
         use googletest::prelude::*;
         "#

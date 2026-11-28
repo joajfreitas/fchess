@@ -1,7 +1,7 @@
 use anyhow::{Result, anyhow};
 
 use crate::board::Board;
-use crate::move_generator::MoveGenerator;
+use crate::movegen::MoveGen;
 use crate::moves::Move;
 
 fn _perft(board: &Board, search_depth: u32) -> Result<u64> {
@@ -9,7 +9,7 @@ fn _perft(board: &Board, search_depth: u32) -> Result<u64> {
         return Ok(1);
     }
 
-    let move_gen = MoveGenerator::new();
+    let move_gen = MoveGen::new();
 
     let mut stack = Vec::<(Board, u64)>::new();
     let mut acc: u64 = 0;
@@ -44,7 +44,7 @@ pub fn perft(board: &Board, search_depth: u32) -> Result<(u64, Vec<(Move, u64)>)
         return Err(anyhow!("0 depth doesn't make sense for perft"));
     }
 
-    let move_gen = MoveGenerator::new();
+    let move_gen = MoveGen::new();
     let moves = move_gen
         .generate_moves(board)
         .iter()

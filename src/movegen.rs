@@ -101,7 +101,7 @@ pub fn generate_black_pawn_attacks() -> Vec<u64> {
 }
 
 #[derive(Clone, Copy, Debug)]
-pub struct MoveGenerator {
+pub struct MoveGen {
     knight_moves: [u64; 64],
     black_pawn_moves: [u64; 64],
     white_pawn_moves: [u64; 64],
@@ -109,15 +109,15 @@ pub struct MoveGenerator {
     white_pawn_attacks: [u64; 64],
 }
 
-impl Default for MoveGenerator {
+impl Default for MoveGen {
     fn default() -> Self {
-        MoveGenerator::new()
+        Self::new()
     }
 }
 
-impl MoveGenerator {
-    pub fn new() -> MoveGenerator {
-        MoveGenerator {
+impl MoveGen {
+    pub fn new() -> Self {
+        Self {
             knight_moves: generate_knight_moves().try_into().unwrap(),
             black_pawn_moves: generate_black_pawn_moves().try_into().unwrap(),
             white_pawn_moves: generate_white_pawn_moves().try_into().unwrap(),
@@ -709,7 +709,7 @@ mod tests {
 
         println!("Board:\n{}", board);
 
-        let mov_gen = MoveGenerator::new();
+        let mov_gen = MoveGen::new();
 
         assert!(mov_gen.check(&board));
     }
@@ -717,7 +717,7 @@ mod tests {
     #[gtest]
     fn test_attack_patterns() {
         let board = Board::from_fen("8/8/8/3p4/3R4/8/8/8 w - - 0 1").unwrap();
-        let moves = MoveGenerator::new()
+        let moves = MoveGen::new()
             .generate_moves_for_piece(&board, sq!("d4").unwrap())
             .unwrap();
 
@@ -736,7 +736,7 @@ mod tests {
     fn test_checkmate(#[case] fen: &str) {
         let board = BoardBuilder::new().with_fen(fen).unwrap().build();
 
-        let mov_gen = MoveGenerator::new();
+        let mov_gen = MoveGen::new();
 
         assert!(mov_gen.checkmate(&board));
     }
@@ -761,7 +761,7 @@ mod tests {
     //     a   b   c   d   e   f   g   h
     #[gtest]
     fn test_white_queen_side_castling() -> googletest::Result<()> {
-        let moves = MoveGenerator::new()
+        let moves = MoveGen::new()
             .generate_attacks_for_piece(
                 &Board::from_fen("8/8/8/8/8/8/P7/R3K3 w Q 0 1").or_fail()?,
                 sq!("e1").or_fail()?,
@@ -798,7 +798,7 @@ mod tests {
     //     a   b   c   d   e   f   g   h
     #[gtest]
     fn test_black_queen_side_castling() -> googletest::Result<()> {
-        let moves = MoveGenerator::new()
+        let moves = MoveGen::new()
             .generate_attacks_for_piece(
                 &Board::from_fen("r3k3/p7/8/8/8/8/8/8 b q 0 1").or_fail()?,
                 sq!("e8").or_fail()?,
@@ -817,7 +817,7 @@ mod tests {
 
     #[gtest]
     fn test_pawn_attack() -> googletest::Result<()> {
-        let moves = MoveGenerator::new()
+        let moves = MoveGen::new()
             .generate_attacks_for_piece(
                 &Board::from_fen("8/8/8/8/8/3p1p2/4P3/8 w - - 0 1").or_fail()?,
                 sq!("e2").or_fail()?,
@@ -839,7 +839,7 @@ mod tests {
 
     #[gtest]
     fn test_king_move_into_attacked_by_pawn_square() -> googletest::Result<()> {
-        let moves = MoveGenerator::new()
+        let moves = MoveGen::new()
             .generate_moves_for_piece(
                 &Board::from_fen("8/8/8/2p3p1/8/3PKP2/3PPP2/8 w - - 0 1").or_fail()?,
                 sq!("e3").or_fail()?,
@@ -858,7 +858,7 @@ mod tests {
 
     #[gtest]
     fn test_king_move_into_attacked_by_king_square() -> googletest::Result<()> {
-        let moves = MoveGenerator::new()
+        let moves = MoveGen::new()
             .generate_moves_for_piece(
                 &Board::from_fen("8/8/8/3k4/8/4K3/8/8 w - - 0 1").or_fail()?,
                 sq!("e3").or_fail()?,
@@ -901,7 +901,7 @@ mod tests {
 
         let piece = board.get_piece(sq!("d2").unwrap()).unwrap();
 
-        let attacked_squares = MoveGenerator::new().attacked_space_for_piece(board, &piece);
+        let attacked_squares = MoveGen::new().attacked_space_for_piece(board, &piece);
         let expected_squares = from_squares(&squares);
 
         expect_that!(
@@ -914,7 +914,7 @@ mod tests {
     #[gtest]
     fn test_filter_discovered_check() -> Result<()> {
         let board = &Board::from_fen("4k3/8/8/p1K1Pp1r/Pp5p/6pP/6P1/8 w - f6 0 1").unwrap();
-        let move_generator = MoveGenerator::new();
+        let move_generator = MoveGen::new();
 
         let mut mov = move_generator
             .generate_moves_for_piece(board, sq!("e5")?)

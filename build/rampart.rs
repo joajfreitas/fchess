@@ -66,7 +66,7 @@ impl RampartSuites {
             test_file,
             r#"
     use fchess::Board;
-    use fchess::MoveGenerator;
+    use fchess::MoveGen;
     use fchess::Move;
     use googletest::prelude::*;
     "#

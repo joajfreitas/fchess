@@ -6,7 +6,7 @@ use std::time::{Duration, SystemTime, UNIX_EPOCH};
 use crate::board::Board;
 use crate::book::Book;
 use crate::eval::Eval;
-use crate::move_generator::MoveGenerator;
+use crate::movegen::MoveGen;
 use crate::moves::Move;
 use crate::side::Side;
 
@@ -70,7 +70,7 @@ impl SearchConfig {
 #[derive(Clone, Debug, Default)]
 pub struct Search {
     eval: Eval,
-    move_generator: MoveGenerator,
+    move_generator: MoveGen,
     transposition_table: HashMap<u64, f32>,
     search_queue: PriorityQueue<Board, u32>,
     opening_book: Option<Book>,
@@ -102,7 +102,7 @@ impl Search {
     pub fn new() -> Self {
         Self {
             eval: Eval::new(),
-            move_generator: MoveGenerator::new(),
+            move_generator: MoveGen::new(),
             transposition_table: HashMap::default(),
             search_queue: PriorityQueue::new(),
             opening_book: None,
