@@ -9,7 +9,7 @@ fn {name}() {{
             .expect("Can't read expected SAN"))
         .collect::<Vec<Move>>();
 
-    let mut moves = MoveGenerator::new()
+    let mut moves = MoveGen::new()
         .generate_moves(&board)
         .into_iter()
         .flat_map(|moveset| moveset.into_iter().collect::<Vec<Move>>())

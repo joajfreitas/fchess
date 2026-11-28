@@ -3,7 +3,7 @@ use std::fmt;
 use crate::bitwise;
 
 use crate::fen::{read_fen, write_fen};
-use crate::move_generator::MoveGenerator;
+use crate::movegen::MoveGen;
 use crate::moves::{Move, Scope};
 use crate::piece::{ColoredPieceType, Piece, PieceType};
 use crate::side::Side;
@@ -444,7 +444,7 @@ impl Board {
         Ok(result)
     }
 
-    pub fn checkmate(self: &Board, move_generator: &MoveGenerator) -> bool {
+    pub fn checkmate(self: &Board, move_generator: &MoveGen) -> bool {
         move_generator.generate_moves(self).is_empty()
     }
 

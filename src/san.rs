@@ -2,7 +2,7 @@ use anyhow::{Result, anyhow};
 use regex::{Match, Regex};
 
 use crate::board::Board;
-use crate::move_generator::MoveGenerator;
+use crate::movegen::MoveGen;
 use crate::moves::{Move, Scope};
 use crate::piece::ColoredPieceType;
 use crate::side::Side;
@@ -98,7 +98,7 @@ pub fn read_san(algebra: &str, board: &Board) -> Result<Move> {
         .map(handle_piece_type);
 
     let dst = Square::from_rank_file(dst_file.unwrap(), dst_rank.unwrap());
-    let move_generator = MoveGenerator::new(); // TODO: should not do this here if expensive
+    let move_generator = MoveGen::new(); // TODO: should not do this here if expensive
     let mut matches: Vec<(Move, ColoredPieceType)> = Vec::new();
     let moves = move_generator.generate_moves(board);
     for moveset in moves {

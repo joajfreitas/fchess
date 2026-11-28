@@ -274,7 +274,7 @@ macro_rules! mv {
 mod tests {
     use anyhow::Result;
 
-    use crate::move_generator::MoveGenerator;
+    use crate::movegen::MoveGen;
     use crate::sq;
 
     use super::Board;
@@ -282,12 +282,10 @@ mod tests {
 
     #[test]
     fn test_king_move() -> Result<()> {
-        let move_generator = MoveGenerator::new();
+        let movegen = MoveGen::new();
         let board = Board::from_fen("8/K7/8/8/8/8/8/8")?;
         let origin = sq!("a7").unwrap();
-        let moveset = move_generator
-            .generate_attacks_for_piece(&board, origin)
-            .unwrap();
+        let moveset = movegen.generate_attacks_for_piece(&board, origin).unwrap();
 
         assert_eq!(
             moveset.into_iter().collect::<Vec<Move>>(),
