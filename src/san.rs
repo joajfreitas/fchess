@@ -98,9 +98,9 @@ pub fn read_san(algebra: &str, board: &Board) -> Result<Move> {
         .map(handle_piece_type);
 
     let dst = Square::from_rank_file(dst_file.unwrap(), dst_rank.unwrap());
-    let move_generator = MoveGen::new(); // TODO: should not do this here if expensive
+    let movegen = MoveGen::new(); // TODO: should not do this here if expensive
     let mut matches: Vec<(Move, ColoredPieceType)> = Vec::new();
-    let moves = move_generator.generate_moves(board);
+    let moves = movegen.generate_moves(board);
     for moveset in moves {
         for mov in moveset.into_iter() {
             let piece_type = board.piece_at(mov.get_src()).unwrap();

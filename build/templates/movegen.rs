@@ -6,13 +6,13 @@ fn {name}() {{
     let expected_moves = {moves:?}.to_vec();
 
     let board = Board::from_fen(starting_fen).unwrap();
-    let move_generator = MoveGen::new();
+    let movegen = MoveGen::new();
 
     let movesets: Vec<MoveSet> = if square.is_none() {{
-        move_generator.generate_moves(&board)
+        movegen.generate_moves(&board)
     }}
     else {{
-        vec![move_generator
+        vec![movegen
             .generate_moves_for_piece(
                 &board,
                 Square::from_algebraic(square.unwrap()).unwrap()

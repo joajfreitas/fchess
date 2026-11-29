@@ -444,8 +444,8 @@ impl Board {
         Ok(result)
     }
 
-    pub fn checkmate(self: &Board, move_generator: &MoveGen) -> bool {
-        move_generator.generate_moves(self).is_empty()
+    pub fn checkmate(self: &Board, movegen: &MoveGen) -> bool {
+        movegen.generate_moves(self).is_empty()
     }
 
     pub fn zobrist_hash(&self) -> u64 {
@@ -572,8 +572,8 @@ mod tests {
     //#[test]
     //fn test_checkmate() {
     //    let board = Board::from_fen("k7/1R6/2K5/8/8/8/8/8 b - - 0 1").unwrap();
-    //    let move_generator = MoveGenerator::new();
+    //    let movegen = MoveGenerator::new();
 
-    //    assert!(board.checkmate(&move_generator));
+    //    assert!(board.checkmate(&movegen));
     //}
 }
