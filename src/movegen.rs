@@ -914,13 +914,11 @@ mod tests {
     #[gtest]
     fn test_filter_discovered_check() -> Result<()> {
         let board = &Board::from_fen("4k3/8/8/p1K1Pp1r/Pp5p/6pP/6P1/8 w - f6 0 1").unwrap();
-        let move_generator = MoveGen::new();
+        let movegen = MoveGen::new();
 
-        let mut mov = move_generator
-            .generate_moves_for_piece(board, sq!("e5")?)
-            .unwrap();
+        let mut mov = movegen.generate_moves_for_piece(board, sq!("e5")?).unwrap();
 
-        let moves = move_generator
+        let moves = movegen
             .filter_discovered_check(board, &mut mov)
             .unwrap()
             .into_iter()

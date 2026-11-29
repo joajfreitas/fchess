@@ -70,7 +70,7 @@ impl SearchConfig {
 #[derive(Clone, Debug, Default)]
 pub struct Search {
     eval: Eval,
-    move_generator: MoveGen,
+    movegen: MoveGen,
     transposition_table: HashMap<u64, f32>,
     search_queue: PriorityQueue<Board, u32>,
     opening_book: Option<Book>,
@@ -102,7 +102,7 @@ impl Search {
     pub fn new() -> Self {
         Self {
             eval: Eval::new(),
-            move_generator: MoveGen::new(),
+            movegen: MoveGen::new(),
             transposition_table: HashMap::default(),
             search_queue: PriorityQueue::new(),
             opening_book: None,
@@ -124,7 +124,7 @@ impl Search {
         let mut max: i32 = -10000000;
         let mut best_node: Option<Node> = None;
         for mov in self
-            .move_generator
+            .movegen
             .generate_moves(&node.board)
             .iter()
             .flat_map(|moveset| moveset.into_iter())
@@ -169,7 +169,7 @@ impl Search {
         let mut best_evaluation = -1000000000;
         let mut best_node: Option<Node> = None;
         for mov in self
-            .move_generator
+            .movegen
             .generate_moves(board)
             .iter()
             .flat_map(|moveset| moveset.into_iter())
