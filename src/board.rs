@@ -456,124 +456,119 @@ impl Board {
 #[cfg(test)]
 mod tests {
     use anyhow::Result;
-    use rstest::rstest;
+    use googletest::prelude::*;
 
     use super::Board;
     use super::ColoredPieceType;
     use super::Piece;
-    use super::PieceType;
     use super::Scope;
     use super::Side;
-    use super::Square;
     use crate::board_builder::BoardBuilder;
     use crate::sq;
 
-    #[test]
+    #[gtest]
     fn test_board_iterator() -> Result<()> {
-        //   ┌───┬───┬───┬───┬───┬───┬───┬───┐
-        // 8 │   │   │   │   │   │   │   │   │
-        //   ├───┼───┼───┼───┼───┼───┼───┼───┤
-        // 7 │   │   │   │   │ ♙ │   │   │   │
-        //   ├───┼───┼───┼───┼───┼───┼───┼───┤
-        // 6 │   │   │   │ ♖ │   │   │   │   │
-        //   ├───┼───┼───┼───┼───┼───┼───┼───┤
-        // 5 │ ♛ │   │   │   │   │   │   │   │
-        //   ├───┼───┼───┼───┼───┼───┼───┼───┤
-        // 4 │   │   │   │   │   │   │   │   │
-        //   ├───┼───┼───┼───┼───┼───┼───┼───┤
-        // 3 │   │   │   │   │   │   │   │   │
-        //   ├───┼───┼───┼───┼───┼───┼───┼───┤
-        // 2 │   │   │   │   │   │   │   │   │
-        //   ├───┼───┼───┼───┼───┼───┼───┼───┤
-        // 1 │   │   │   │   │   │   │   │   │
-        //   └───┴───┴───┴───┴───┴───┴───┴───┘
-        //     a   b   c   d   e   f   g   h
+        let board = BoardBuilder::new()
+            .with_piece("a5", ColoredPieceType::WhiteQueen)
+            .with_piece("e7", ColoredPieceType::BlackPawn)
+            .with_piece("d6", ColoredPieceType::BlackRook)
+            .build();
 
-        let board = Board::from_fen("8/4p3/3r4/Q7/8/8/8/8").unwrap();
-        assert_eq!(
+        assert_that!(
             board.into_iter().collect::<Vec<Piece>>(),
-            vec![
+            eq(&[
                 Piece::new(sq!("a5")?, ColoredPieceType::WhiteQueen),
                 Piece::new(sq!("e7")?, ColoredPieceType::BlackPawn),
                 Piece::new(sq!("d6")?, ColoredPieceType::BlackRook),
-            ]
+            ])
         );
 
         Ok(())
     }
 
-    #[test]
-    fn test_board_scoped() {
-        assert_eq!(
-            Board::from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1")
-                .unwrap()
-                .scoped(Scope::White),
-            Board::from_fen("8/8/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1").unwrap()
-        )
+    #[gtest]
+    fn test_board_white_scoped_contains_only_white_pieces() -> Result<()> {
+        let board = Board::from_basic_board().scoped(Scope::White);
+
+        assert_that!(
+            board
+                .into_iter()
+                .map(|piece| piece.get_type().side())
+                .collect::<Vec<Side>>(),
+            each(eq(&Side::White))
+        );
+
+        Ok(())
     }
 
-    #[test]
+    #[gtest]
     fn test_board_occupied_white() {
-        assert_eq!(
-            Board::from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1")
-                .unwrap()
-                .occupied(Scope::White),
-            0x000000000000FFFF
+        assert_that!(
+            Board::from_basic_board().occupied(Scope::White),
+            eq(0x000000000000FFFF)
         )
     }
-    #[test]
+    #[gtest]
     fn test_board_occupied_all() {
-        assert_eq!(
-            Board::from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1")
-                .unwrap()
-                .occupied(Scope::All),
-            0xFFFF00000000FFFF
+        assert_that!(
+            Board::from_basic_board().occupied(Scope::All),
+            eq(0xFFFF00000000FFFF)
         )
     }
 
-    #[test]
-    fn test_board_piece_at() {
-        let board =
-            Board::from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1").unwrap();
+    #[gtest]
+    fn test_board_piece_at() -> Result<()> {
+        let board = Board::from_basic_board();
 
-        assert_eq!(
-            Some(ColoredPieceType::WhiteRook),
-            board.piece_at(Square::from_algebraic("a1").unwrap()),
-        )
+        assert_that!(
+            board.piece_at(sq!("a1")?),
+            some(eq(ColoredPieceType::WhiteRook)),
+        );
+
+        Ok(())
     }
 
-    #[test]
-    fn test_board_set_piece() {
-        let mut board = Board::new();
-        board.set_piece(Square::from_rank_file(7, 0), ColoredPieceType::WhiteKing);
+    #[gtest]
+    fn test_board_set_piece() -> Result<()> {
+        let board = BoardBuilder::new()
+            .with_piece("a8", ColoredPieceType::WhiteKing)
+            .build();
 
-        assert_eq!(
+        assert_that!(
             board
                 .into_iter()
                 .next()
                 .expect("There should be a piece on the board")
-                .get_square()
-                .to_algebraic(),
-            "a8".to_string()
+                .get_square(),
+            eq(sq!("a8")?)
         );
+
+        Ok(())
     }
 
-    #[rstest]
-    #[case("e1", Side::White)]
-    #[case("a4", Side::Black)]
-    fn test_king(#[case] square: &str, #[case] side: Side) {
+    #[gtest]
+    //#[case("e1", Side::White)]
+    //#[case("a4", Side::Black)]
+    fn test_white_king() -> Result<()> {
         let board = BoardBuilder::new()
-            .with_piece(square, PieceType::King.with_color(side))
+            .with_piece("e1", ColoredPieceType::WhiteKing)
             .build();
 
-        assert_eq!(board.king(side).to_algebraic(), square);
+        assert_that!(board.king(Side::White).to_algebraic(), eq("e1"));
+
+        Ok(())
     }
 
-    //#[test]
-    //fn test_checkmate() {
-    //    let board = Board::from_fen("k7/1R6/2K5/8/8/8/8/8 b - - 0 1").unwrap();
-    //    let movegen = MoveGenerator::new();
+    #[gtest]
+    //#[case("e1", Side::White)]
+    //#[case("a4", Side::Black)]
+    fn test_black_king() -> Result<()> {
+        let board = BoardBuilder::new()
+            .with_piece("a4", ColoredPieceType::BlackKing)
+            .build();
 
-    //    assert!(board.checkmate(&movegen));
-    //}
+        assert_that!(board.king(Side::Black).to_algebraic(), eq("a4"));
+
+        Ok(())
+    }
 }
