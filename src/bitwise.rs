@@ -17,7 +17,6 @@ where
     (bitfield & !mask) | (value << position)
 }
 
-/// Set bit in bitfield to true
 pub fn enable_bit<T>(
     bitfield: T,
     position: u8,
@@ -35,6 +34,18 @@ where
 <T as std::ops::BitAnd<<T as std::ops::Not>::Output>>::Output: std::ops::BitOr<T>
 {
     bitfield | (T::one() << position)
+}
+
+pub fn clear_bit<T>(bitfield: T, position: u8) -> T
+where
+    T: num::Unsigned
+        + std::ops::Not
+        + std::ops::Shl<u8>
+        + std::ops::BitAnd<<<T as std::ops::Shl<u8>>::Output as std::ops::Not>::Output, Output = T>,
+    <T as std::ops::Shl<u8>>::Output: std::ops::Not,
+{
+    let mask = !(T::one() << position);
+    bitfield & mask
 }
 
 pub fn get_bit<T>(

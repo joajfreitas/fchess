@@ -1,6 +1,7 @@
 use std::convert::TryInto;
 
 use crate::bitboard::{Bitboard, BitboardExt};
+use crate::bitwise;
 use crate::board::Board;
 use crate::common::*;
 use crate::dumb7fill::dumb7fill;
@@ -287,7 +288,7 @@ impl MoveGen {
             );
 
             if diagonal_attacked.mov & diagonal_enemy_mask != 0 {
-                moveset.mov &= !(1u64 << mov.get_dst().to_index());
+                moveset.mov = bitwise::clear_bit(moveset.mov, mov.get_dst().to_index());
                 continue;
             }
 
@@ -298,7 +299,7 @@ impl MoveGen {
             );
 
             if orthogonal_attacked.mov & orthogonal_enemy_mask != 0 {
-                moveset.mov &= !(1u64 << mov.get_dst().to_index());
+                moveset.mov = bitwise::clear_bit(moveset.mov, mov.get_dst().to_index());
                 continue;
             }
 
@@ -308,7 +309,7 @@ impl MoveGen {
                 self.knight_attacks(PieceType::King.with_color(turn), king_square, occupied);
 
             if knight_attacked.mov & knight_enemy_mask != 0 {
-                moveset.mov &= !(1u64 << mov.get_dst().to_index());
+                moveset.mov = bitwise::clear_bit(moveset.mov, mov.get_dst().to_index());
                 continue;
             }
 
@@ -321,7 +322,7 @@ impl MoveGen {
             );
 
             if pawn_attacked.mov & pawn_enemy_mask != 0 {
-                moveset.mov &= !(1u64 << mov.get_dst().to_index());
+                moveset.mov = bitwise::clear_bit(moveset.mov, mov.get_dst().to_index());
                 continue;
             }
         }
