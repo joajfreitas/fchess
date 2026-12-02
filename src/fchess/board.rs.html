@@ -547,29 +547,25 @@
 <a href=#547 id=547 data-nosnippet>547</a>    }
 <a href=#548 id=548 data-nosnippet>548</a>
 <a href=#549 id=549 data-nosnippet>549</a>    <span class="attr">#[gtest]
-<a href=#550 id=550 data-nosnippet>550</a>    </span><span class="comment">//#[case("e1", Side::White)]
-<a href=#551 id=551 data-nosnippet>551</a>    //#[case("a4", Side::Black)]
-<a href=#552 id=552 data-nosnippet>552</a>    </span><span class="kw">fn </span>test_white_king() -&gt; <span class="prelude-ty">Result</span>&lt;()&gt; {
-<a href=#553 id=553 data-nosnippet>553</a>        <span class="kw">let </span>board = BoardBuilder::new()
-<a href=#554 id=554 data-nosnippet>554</a>            .with_piece(<span class="string">"e1"</span>, ColoredPieceType::WhiteKing)
-<a href=#555 id=555 data-nosnippet>555</a>            .build();
+<a href=#550 id=550 data-nosnippet>550</a>    </span><span class="kw">fn </span>test_white_king() -&gt; <span class="prelude-ty">Result</span>&lt;()&gt; {
+<a href=#551 id=551 data-nosnippet>551</a>        <span class="kw">let </span>board = BoardBuilder::new()
+<a href=#552 id=552 data-nosnippet>552</a>            .with_piece(<span class="string">"e1"</span>, ColoredPieceType::WhiteKing)
+<a href=#553 id=553 data-nosnippet>553</a>            .build();
+<a href=#554 id=554 data-nosnippet>554</a>
+<a href=#555 id=555 data-nosnippet>555</a>        <span class="macro">assert_that!</span>(board.king(Side::White).to_algebraic(), eq(<span class="string">"e1"</span>));
 <a href=#556 id=556 data-nosnippet>556</a>
-<a href=#557 id=557 data-nosnippet>557</a>        <span class="macro">assert_that!</span>(board.king(Side::White).to_algebraic(), eq(<span class="string">"e1"</span>));
-<a href=#558 id=558 data-nosnippet>558</a>
-<a href=#559 id=559 data-nosnippet>559</a>        <span class="prelude-val">Ok</span>(())
-<a href=#560 id=560 data-nosnippet>560</a>    }
-<a href=#561 id=561 data-nosnippet>561</a>
-<a href=#562 id=562 data-nosnippet>562</a>    <span class="attr">#[gtest]
-<a href=#563 id=563 data-nosnippet>563</a>    </span><span class="comment">//#[case("e1", Side::White)]
-<a href=#564 id=564 data-nosnippet>564</a>    //#[case("a4", Side::Black)]
-<a href=#565 id=565 data-nosnippet>565</a>    </span><span class="kw">fn </span>test_black_king() -&gt; <span class="prelude-ty">Result</span>&lt;()&gt; {
-<a href=#566 id=566 data-nosnippet>566</a>        <span class="kw">let </span>board = BoardBuilder::new()
-<a href=#567 id=567 data-nosnippet>567</a>            .with_piece(<span class="string">"a4"</span>, ColoredPieceType::BlackKing)
-<a href=#568 id=568 data-nosnippet>568</a>            .build();
-<a href=#569 id=569 data-nosnippet>569</a>
-<a href=#570 id=570 data-nosnippet>570</a>        <span class="macro">assert_that!</span>(board.king(Side::Black).to_algebraic(), eq(<span class="string">"a4"</span>));
-<a href=#571 id=571 data-nosnippet>571</a>
-<a href=#572 id=572 data-nosnippet>572</a>        <span class="prelude-val">Ok</span>(())
-<a href=#573 id=573 data-nosnippet>573</a>    }
-<a href=#574 id=574 data-nosnippet>574</a>}
+<a href=#557 id=557 data-nosnippet>557</a>        <span class="prelude-val">Ok</span>(())
+<a href=#558 id=558 data-nosnippet>558</a>    }
+<a href=#559 id=559 data-nosnippet>559</a>
+<a href=#560 id=560 data-nosnippet>560</a>    <span class="attr">#[gtest]
+<a href=#561 id=561 data-nosnippet>561</a>    </span><span class="kw">fn </span>test_black_king() -&gt; <span class="prelude-ty">Result</span>&lt;()&gt; {
+<a href=#562 id=562 data-nosnippet>562</a>        <span class="kw">let </span>board = BoardBuilder::new()
+<a href=#563 id=563 data-nosnippet>563</a>            .with_piece(<span class="string">"a4"</span>, ColoredPieceType::BlackKing)
+<a href=#564 id=564 data-nosnippet>564</a>            .build();
+<a href=#565 id=565 data-nosnippet>565</a>
+<a href=#566 id=566 data-nosnippet>566</a>        <span class="macro">assert_that!</span>(board.king(Side::Black).to_algebraic(), eq(<span class="string">"a4"</span>));
+<a href=#567 id=567 data-nosnippet>567</a>
+<a href=#568 id=568 data-nosnippet>568</a>        <span class="prelude-val">Ok</span>(())
+<a href=#569 id=569 data-nosnippet>569</a>    }
+<a href=#570 id=570 data-nosnippet>570</a>}
 </code></pre></div></section></main></body></html>
