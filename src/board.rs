@@ -547,8 +547,6 @@ mod tests {
     }
 
     #[gtest]
-    //#[case("e1", Side::White)]
-    //#[case("a4", Side::Black)]
     fn test_white_king() -> Result<()> {
         let board = BoardBuilder::new()
             .with_piece("e1", ColoredPieceType::WhiteKing)
@@ -560,8 +558,6 @@ mod tests {
     }
 
     #[gtest]
-    //#[case("e1", Side::White)]
-    //#[case("a4", Side::Black)]
     fn test_black_king() -> Result<()> {
         let board = BoardBuilder::new()
             .with_piece("a4", ColoredPieceType::BlackKing)

@@ -13,7 +13,7 @@ pub struct Eval {
     rook_table: [i32; 64],
     queen_table: [i32; 64],
     king_middle_table: [i32; 64],
-    //king_end_table: [i32; 64],
+    king_end_table: [i32; 64],
 }
 
 impl Eval {
@@ -60,12 +60,12 @@ impl Eval {
                 -20, -30, -30, -40, -40, -30, -30, -20, -10, -20, -20, -20, -20, -20, -20, -10, 20,
                 20, 0, 0, 0, 0, 20, 20, 20, 30, 10, 0, 0, 10, 30, 20,
             ],
-            //king_end_table: [
-            //    -50, -40, -30, -20, -20, -30, -40, -50, -30, -20, -10, 0, 0, -10, -20, -30, -30,
-            //    -10, 20, 30, 30, 20, -10, -30, -30, -10, 30, 40, 40, 30, -10, -30, -30, -10, 30,
-            //    40, 40, 30, -10, -30, -30, -10, 20, 30, 30, 20, -10, -30, -30, -30, 0, 0, 0, 0,
-            //    -30, -30, -50, -30, -30, -30, -30, -30, -30, -50,
-            //],
+            king_end_table: [
+                -50, -40, -30, -20, -20, -30, -40, -50, -30, -20, -10, 0, 0, -10, -20, -30, -30,
+                -10, 20, 30, 30, 20, -10, -30, -30, -10, 30, 40, 40, 30, -10, -30, -30, -10, 30,
+                40, 40, 30, -10, -30, -30, -10, 20, 30, 30, 20, -10, -30, -30, -30, 0, 0, 0, 0,
+                -30, -30, -50, -30, -30, -30, -30, -30, -30, -50,
+            ],
         }
     }
 
@@ -73,29 +73,75 @@ impl Eval {
         self.piece_value[*piece_type as usize] * if *side == Side::White { 1 } else { -1 }
     }
 
-    fn piece_square_table(&self, index: usize, piece_type: &ColoredPieceType, side: &Side) -> i32 {
+    fn piece_square_table(
+        &self,
+        index: usize,
+        piece_type: &ColoredPieceType,
+        side: &Side,
+        end_game: bool,
+    ) -> i32 {
         let index = if piece_type.is_black() {
             index
         } else {
             63 - index
         };
-        let s = match (*piece_type).try_into().unwrap() {
-            PieceType::Pawn => self.pawn_table[index],
-            PieceType::Rook => self.rook_table[index],
-            PieceType::King => self.king_middle_table[index],
-            PieceType::Queen => self.queen_table[index],
-            PieceType::Bishop => self.bishop_table[index],
-            PieceType::Knight => self.knight_table[index],
+        let s = match ((*piece_type).try_into().unwrap(), end_game) {
+            (PieceType::Pawn, _) => self.pawn_table[index],
+            (PieceType::Rook, _) => self.rook_table[index],
+            (PieceType::King, false) => self.king_middle_table[index],
+            (PieceType::King, true) => self.king_end_table[index],
+            (PieceType::Queen, _) => self.queen_table[index],
+            (PieceType::Bishop, _) => self.bishop_table[index],
+            (PieceType::Knight, _) => self.knight_table[index],
         };
         s * (if piece_type.side() == *side { 1 } else { -1 })
     }
 
+    fn end_game(&self, board: &Board) -> bool {
+        let white_queen = board.get_piece_mask(ColoredPieceType::WhiteQueen);
+        let black_queen = board.get_piece_mask(ColoredPieceType::BlackQueen);
+
+        let white_pawn = board.get_piece_mask(ColoredPieceType::WhitePawn);
+        let white_bishop = board.get_piece_mask(ColoredPieceType::WhiteBishop);
+        let white_knight = board.get_piece_mask(ColoredPieceType::WhiteKnight);
+        let white_rook = board.get_piece_mask(ColoredPieceType::WhiteRook);
+
+        let white_at_most_one_minor_piece = matches!(
+            (
+                white_pawn.count_ones() <= 1,
+                white_bishop.count_ones() <= 1,
+                white_knight.count_ones() <= 1,
+                white_rook == 0,
+            ),
+            (false, true, true, true) | (true, false, true, true) | (true, true, false, true)
+        );
+
+        let black_pawn = board.get_piece_mask(ColoredPieceType::BlackPawn);
+        let black_bishop = board.get_piece_mask(ColoredPieceType::BlackBishop);
+        let black_knight = board.get_piece_mask(ColoredPieceType::BlackKnight);
+        let black_rook = board.get_piece_mask(ColoredPieceType::BlackRook);
+
+        let black_at_most_one_minor_piece = matches!(
+            (
+                black_pawn.count_ones() <= 1,
+                black_bishop.count_ones() <= 1,
+                black_knight.count_ones() <= 1,
+                black_rook == 0,
+            ),
+            (false, true, true, true) | (true, false, true, true) | (true, true, false, true)
+        );
+
+        (white_queen == 0 || white_at_most_one_minor_piece)
+            && (black_queen == 0 || black_at_most_one_minor_piece)
+    }
+
     pub fn eval(&self, board: &Board, side: &Side) -> i32 {
+        let end_game = self.end_game(board);
         let mut s: i32 = 0;
         for piece_type in COLORED_PIECE_TYPES {
             for i in BitIter::from(board.get_piece_mask(piece_type)) {
                 s += self.piece_value(&piece_type, side)
-                    + self.piece_square_table(i, &piece_type, side);
+                    + self.piece_square_table(i, &piece_type, side, end_game);
             }
         }
 
@@ -143,6 +189,7 @@ mod tests {
 
         Ok(())
     }
+
     #[gtest]
     fn test_eval_initial_black_pawn_moves() -> Result<()> {
         let basic_board_builder = BoardBuilder::new()
@@ -158,6 +205,24 @@ mod tests {
 
         assert_that!(e7e5_eval, eq(0));
         assert_that!(e7e5_eval, gt(h7h5_eval));
+
+        Ok(())
+    }
+
+    #[gtest]
+    fn test_center_pawn_better_than_initial_position_pawn() -> Result<()> {
+        let eval = Eval::new();
+
+        let initial_position_pawn = BoardBuilder::new()
+            .with_piece("e2", ColoredPieceType::WhitePawn)
+            .build();
+        let initial_position_pawn_eval = eval.eval(&initial_position_pawn, &Side::White);
+        let center_pawn = BoardBuilder::new()
+            .with_piece("e4", ColoredPieceType::WhitePawn)
+            .build();
+        let center_pawn_eval = eval.eval(&center_pawn, &Side::White);
+
+        assert_that!(center_pawn_eval, gt(initial_position_pawn_eval));
 
         Ok(())
     }
