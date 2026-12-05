@@ -1,381 +1,381 @@
-rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 ;depth 2 ;node_count 400 ;eval 70 ;time 2.887947 ;nps 138506.7
-rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 ;depth 3 ;node_count 9302 ;eval 320 ;time 58.450573999999996 ;nps 159143
-rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 ;depth 4 ;node_count 206583 ;eval 930 ;time 1414.370401 ;nps 146060.05
-rnbqkbnr/pppp1pp1/8/3Pp2p/3Q4/8/PPP1PPPP/RNB1KBNR w KQkq e6 0 1 ;depth 2 ;node_count 1307 ;eval 910 ;time 8.50428 ;nps 153687.31
-rnbqkbnr/pppp1pp1/8/3Pp2p/3Q4/8/PPP1PPPP/RNB1KBNR w KQkq e6 0 1 ;depth 3 ;node_count 53152 ;eval 1055 ;time 301.60837000000004 ;nps 176228.53
-rnbqkbnr/pppp1pp1/8/3Pp2p/3Q4/8/PPP1PPPP/RNB1KBNR w KQkq e6 0 1 ;depth 4 ;node_count 1602802 ;eval 1395 ;time 9617.373321000001 ;nps 166656.94
-r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 ;depth 2 ;node_count 2039 ;eval 820 ;time 11.071004 ;nps 184174.81
-r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 ;depth 3 ;node_count 99901 ;eval 1365 ;time 484.695191 ;nps 206110.98
-r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 ;depth 4 ;node_count 4185504 ;eval 1345 ;time 23442.365331 ;nps 178544.44
-4k3/8/8/8/8/8/8/4K2R w K - 0 1 ;depth 2 ;node_count 66 ;eval -485 ;time 0.391242 ;nps 168693.55
-4k3/8/8/8/8/8/8/4K2R w K - 0 1 ;depth 3 ;node_count 1263 ;eval 540 ;time 4.167873 ;nps 303032.28
-4k3/8/8/8/8/8/8/4K2R w K - 0 1 ;depth 4 ;node_count 8322 ;eval 30 ;time 37.379977000000004 ;nps 222632.56
-4k3/8/8/8/8/8/8/R3K3 w Q - 0 1 ;depth 2 ;node_count 71 ;eval -485 ;time 0.416672 ;nps 170397.81
-4k3/8/8/8/8/8/8/R3K3 w Q - 0 1 ;depth 3 ;node_count 1358 ;eval 535 ;time 4.485225 ;nps 302771.88
-4k3/8/8/8/8/8/8/R3K3 w Q - 0 1 ;depth 4 ;node_count 8984 ;eval 30 ;time 40.203763 ;nps 223461.67
-4k2r/8/8/8/8/8/8/4K3 w k - 0 1 ;depth 2 ;node_count 75 ;eval 530 ;time 0.308892 ;nps 242803.31
-4k2r/8/8/8/8/8/8/4K3 w k - 0 1 ;depth 3 ;node_count 534 ;eval -465 ;time 2.224502 ;nps 240053.73
-4k2r/8/8/8/8/8/8/4K3 w k - 0 1 ;depth 4 ;node_count 8824 ;eval 560 ;time 32.65012 ;nps 270259.34
-r3k3/8/8/8/8/8/8/4K3 w q - 0 1 ;depth 2 ;node_count 80 ;eval 515 ;time 0.32812199999999997 ;nps 243811.75
-r3k3/8/8/8/8/8/8/4K3 w q - 0 1 ;depth 3 ;node_count 573 ;eval -465 ;time 2.379463 ;nps 240810.64
-r3k3/8/8/8/8/8/8/4K3 w q - 0 1 ;depth 4 ;node_count 9470 ;eval 555 ;time 35.017074 ;nps 270439.5
-4k3/8/8/8/8/8/8/R3K2R w KQ - 0 1 ;depth 2 ;node_count 112 ;eval -985 ;time 0.674534 ;nps 166040.56
-4k3/8/8/8/8/8/8/R3K2R w KQ - 0 1 ;depth 3 ;node_count 3301 ;eval 1040 ;time 10.405637 ;nps 317231.9
-4k3/8/8/8/8/8/8/R3K2R w KQ - 0 1 ;depth 4 ;node_count 21246 ;eval -470 ;time 97.63520100000001 ;nps 217605.94
-r3k2r/8/8/8/8/8/8/4K3 w kq - 0 1 ;depth 2 ;node_count 130 ;eval 1030 ;time 0.493643 ;nps 263348.22
-r3k2r/8/8/8/8/8/8/4K3 w kq - 0 1 ;depth 3 ;node_count 912 ;eval -965 ;time 3.8522019999999997 ;nps 236747.7
-r3k2r/8/8/8/8/8/8/4K3 w kq - 0 1 ;depth 4 ;node_count 23092 ;eval 1060 ;time 82.995309 ;nps 278232.6
-8/8/8/8/8/8/6k1/4K2R w K - 0 1 ;depth 2 ;node_count 38 ;eval -30 ;time 0.26057199999999997 ;nps 145833.02
-8/8/8/8/8/8/6k1/4K2R w K - 0 1 ;depth 3 ;node_count 602 ;eval 555 ;time 2.103411 ;nps 286201.78
-8/8/8/8/8/8/6k1/4K2R w K - 0 1 ;depth 4 ;node_count 2821 ;eval -10 ;time 13.977056999999999 ;nps 201830.75
-8/8/8/8/8/8/1k6/R3K3 w Q - 0 1 ;depth 2 ;node_count 65 ;eval -30 ;time 0.384662 ;nps 168979.52
-8/8/8/8/8/8/1k6/R3K3 w Q - 0 1 ;depth 3 ;node_count 1083 ;eval 570 ;time 3.65743 ;nps 296109.56
-8/8/8/8/8/8/1k6/R3K3 w Q - 0 1 ;depth 4 ;node_count 5656 ;eval -10 ;time 27.029109 ;nps 209255.88
-4k2r/6K1/8/8/8/8/8/8 w k - 0 1 ;depth 2 ;node_count 32 ;eval 570 ;time 0.152181 ;nps 210275.92
-4k2r/6K1/8/8/8/8/8/8 w k - 0 1 ;depth 3 ;node_count 166 ;eval -30 ;time 0.797234 ;nps 208219.92
-4k2r/6K1/8/8/8/8/8/8 w k - 0 1 ;depth 4 ;node_count 2239 ;eval 590 ;time 8.553137000000001 ;nps 261775.3
-r3k3/1K6/8/8/8/8/8/8 w q - 0 1 ;depth 2 ;node_count 49 ;eval 555 ;time 0.209691 ;nps 233677.17
-r3k3/1K6/8/8/8/8/8/8 w q - 0 1 ;depth 3 ;node_count 292 ;eval -30 ;time 1.3159669999999999 ;nps 221890.06
-r3k3/1K6/8/8/8/8/8/8 w q - 0 1 ;depth 4 ;node_count 4283 ;eval 580 ;time 16.103459 ;nps 265967.7
-r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1 ;depth 2 ;node_count 568 ;eval 505 ;time 2.231382 ;nps 254550.77
-r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1 ;depth 3 ;node_count 14312 ;eval 1000 ;time 47.521193000000004 ;nps 301170.88
-r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1 ;depth 4 ;node_count 328658 ;eval 1020 ;time 1258.572151 ;nps 261135.61
-r3k2r/8/8/8/8/8/8/1R2K2R w Kkq - 0 1 ;depth 2 ;node_count 567 ;eval 505 ;time 2.235862 ;nps 253593.47
-r3k2r/8/8/8/8/8/8/1R2K2R w Kkq - 0 1 ;depth 3 ;node_count 14662 ;eval 1000 ;time 48.233066 ;nps 303982.34
-r3k2r/8/8/8/8/8/8/1R2K2R w Kkq - 0 1 ;depth 4 ;node_count 343627 ;eval 1020 ;time 1319.401252 ;nps 260441.63
-r3k2r/8/8/8/8/8/8/2R1K2R w Kkq - 0 1 ;depth 2 ;node_count 548 ;eval 505 ;time 2.154932 ;nps 254300.38
-r3k2r/8/8/8/8/8/8/2R1K2R w Kkq - 0 1 ;depth 3 ;node_count 14050 ;eval 1000 ;time 46.339075 ;nps 303199.84
-r3k2r/8/8/8/8/8/8/2R1K2R w Kkq - 0 1 ;depth 4 ;node_count 326885 ;eval 1020 ;time 1254.1274979999998 ;nps 260647.34
-r3k2r/8/8/8/8/8/8/R3K1R1 w Qkq - 0 1 ;depth 2 ;node_count 547 ;eval 505 ;time 2.147412 ;nps 254725.22
-r3k2r/8/8/8/8/8/8/R3K1R1 w Qkq - 0 1 ;depth 3 ;node_count 14126 ;eval 1000 ;time 46.626726 ;nps 302959.28
-r3k2r/8/8/8/8/8/8/R3K1R1 w Qkq - 0 1 ;depth 4 ;node_count 330340 ;eval 1020 ;time 1264.992063 ;nps 261139.98
-1r2k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 2 ;node_count 583 ;eval 505 ;time 2.235262 ;nps 260819.53
-1r2k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 3 ;node_count 14835 ;eval 1000 ;time 49.3606 ;nps 300543.34
-1r2k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 4 ;node_count 349540 ;eval 1020 ;time 1329.027971 ;nps 263004.25
-2r1k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 2 ;node_count 560 ;eval 505 ;time 2.165262 ;nps 258629.2
-2r1k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 3 ;node_count 14152 ;eval 1000 ;time 47.181629 ;nps 299947.25
-2r1k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 4 ;node_count 331476 ;eval 1020 ;time 1262.3102720000002 ;nps 262594.72
-r3k1r1/8/8/8/8/8/8/R3K2R w KQq - 0 1 ;depth 2 ;node_count 560 ;eval 505 ;time 2.157312 ;nps 259582.3
-r3k1r1/8/8/8/8/8/8/R3K2R w KQq - 0 1 ;depth 3 ;node_count 14167 ;eval 1000 ;time 47.112548 ;nps 300705.44
-r3k1r1/8/8/8/8/8/8/R3K2R w KQq - 0 1 ;depth 4 ;node_count 334959 ;eval 1020 ;time 1273.357188 ;nps 263051.88
-4k3/8/8/8/8/8/8/4K2R b K - 0 1 ;depth 2 ;node_count 75 ;eval -485 ;time 0.274972 ;nps 272755.03
-4k3/8/8/8/8/8/8/4K2R b K - 0 1 ;depth 3 ;node_count 534 ;eval 550 ;time 2.383403 ;nps 224049.39
-4k3/8/8/8/8/8/8/4K2R b K - 0 1 ;depth 4 ;node_count 8824 ;eval -450 ;time 28.960597 ;nps 304689.84
-4k3/8/8/8/8/8/8/R3K3 b Q - 0 1 ;depth 2 ;node_count 80 ;eval -485 ;time 0.28629099999999996 ;nps 279435.97
-4k3/8/8/8/8/8/8/R3K3 b Q - 0 1 ;depth 3 ;node_count 573 ;eval 535 ;time 2.547153 ;nps 224957.05
-4k3/8/8/8/8/8/8/R3K3 b Q - 0 1 ;depth 4 ;node_count 9470 ;eval -450 ;time 31.057819000000002 ;nps 304915.16
-4k2r/8/8/8/8/8/8/4K3 b k - 0 1 ;depth 2 ;node_count 66 ;eval 530 ;time 0.372962 ;nps 176961.73
-4k2r/8/8/8/8/8/8/4K3 b k - 0 1 ;depth 3 ;node_count 1263 ;eval -470 ;time 4.691435 ;nps 269214
-4k2r/8/8/8/8/8/8/4K3 b k - 0 1 ;depth 4 ;node_count 8322 ;eval 560 ;time 34.964391 ;nps 238013.58
-r3k3/8/8/8/8/8/8/4K3 b q - 0 1 ;depth 2 ;node_count 71 ;eval 515 ;time 0.403363 ;nps 176020.11
-r3k3/8/8/8/8/8/8/4K3 b q - 0 1 ;depth 3 ;node_count 1358 ;eval -470 ;time 5.033357 ;nps 269800.06
-r3k3/8/8/8/8/8/8/4K3 b q - 0 1 ;depth 4 ;node_count 8984 ;eval 555 ;time 37.639875 ;nps 238683.05
-4k3/8/8/8/8/8/8/R3K2R b KQ - 0 1 ;depth 2 ;node_count 130 ;eval -985 ;time 0.432382 ;nps 300660.06
-4k3/8/8/8/8/8/8/R3K2R b KQ - 0 1 ;depth 3 ;node_count 912 ;eval 1050 ;time 4.103822 ;nps 222231.86
-4k3/8/8/8/8/8/8/R3K2R b KQ - 0 1 ;depth 4 ;node_count 23092 ;eval -950 ;time 72.594436 ;nps 318096
-r3k2r/8/8/8/8/8/8/4K3 b kq - 0 1 ;depth 2 ;node_count 112 ;eval 1030 ;time 0.6438929999999999 ;nps 173941.94
-r3k2r/8/8/8/8/8/8/4K3 b kq - 0 1 ;depth 3 ;node_count 3301 ;eval -970 ;time 11.879085 ;nps 277883.34
-r3k2r/8/8/8/8/8/8/4K3 b kq - 0 1 ;depth 4 ;node_count 21246 ;eval 1060 ;time 91.959422 ;nps 231036.69
-8/8/8/8/8/8/6k1/4K2R b K - 0 1 ;depth 2 ;node_count 32 ;eval -30 ;time 0.14067100000000002 ;nps 227481.14
-8/8/8/8/8/8/6k1/4K2R b K - 0 1 ;depth 3 ;node_count 166 ;eval 580 ;time 0.831905 ;nps 199542.02
-8/8/8/8/8/8/6k1/4K2R b K - 0 1 ;depth 4 ;node_count 2239 ;eval -10 ;time 7.641702 ;nps 292997.56
-8/8/8/8/8/8/1k6/R3K3 b Q - 0 1 ;depth 2 ;node_count 49 ;eval -30 ;time 0.187771 ;nps 260956.17
-8/8/8/8/8/8/1k6/R3K3 b Q - 0 1 ;depth 3 ;node_count 292 ;eval 560 ;time 1.381108 ;nps 211424.45
-8/8/8/8/8/8/1k6/R3K3 b Q - 0 1 ;depth 4 ;node_count 4283 ;eval -10 ;time 14.336238 ;nps 298753.4
-4k2r/6K1/8/8/8/8/8/8 b k - 0 1 ;depth 2 ;node_count 38 ;eval 545 ;time 0.263201 ;nps 144376.34
-4k2r/6K1/8/8/8/8/8/8 b k - 0 1 ;depth 3 ;node_count 602 ;eval -10 ;time 2.340633 ;nps 257195.38
-4k2r/6K1/8/8/8/8/8/8 b k - 0 1 ;depth 4 ;node_count 2821 ;eval 565 ;time 13.510044 ;nps 208807.61
-r3k3/1K6/8/8/8/8/8/8 b q - 0 1 ;depth 2 ;node_count 65 ;eval 550 ;time 0.36593200000000004 ;nps 177628.63
-r3k3/1K6/8/8/8/8/8/8 b q - 0 1 ;depth 3 ;node_count 1083 ;eval -10 ;time 4.102003 ;nps 264017.34
-r3k3/1K6/8/8/8/8/8/8 b q - 0 1 ;depth 4 ;node_count 5656 ;eval 580 ;time 25.770021 ;nps 219479.84
-r3k2r/8/8/8/8/8/8/R3K2R b KQkq - 0 1 ;depth 2 ;node_count 568 ;eval 500 ;time 2.0187109999999997 ;nps 281367.66
-r3k2r/8/8/8/8/8/8/R3K2R b KQkq - 0 1 ;depth 3 ;node_count 14312 ;eval 520 ;time 53.38029100000001 ;nps 268113.94
-r3k2r/8/8/8/8/8/8/R3K2R b KQkq - 0 1 ;depth 4 ;node_count 328658 ;eval 1020 ;time 1114.183975 ;nps 294976.4
-r3k2r/8/8/8/8/8/8/1R2K2R b Kkq - 0 1 ;depth 2 ;node_count 583 ;eval 500 ;time 1.983991 ;nps 293852.13
-r3k2r/8/8/8/8/8/8/1R2K2R b Kkq - 0 1 ;depth 3 ;node_count 14835 ;eval 520 ;time 55.565571 ;nps 266981.88
-r3k2r/8/8/8/8/8/8/1R2K2R b Kkq - 0 1 ;depth 4 ;node_count 349540 ;eval 1020 ;time 1176.8596739999998 ;nps 297010.78
-r3k2r/8/8/8/8/8/8/2R1K2R b Kkq - 0 1 ;depth 2 ;node_count 560 ;eval 500 ;time 1.91412 ;nps 292562.63
-r3k2r/8/8/8/8/8/8/2R1K2R b Kkq - 0 1 ;depth 3 ;node_count 14152 ;eval 520 ;time 52.991477 ;nps 267061.8
-r3k2r/8/8/8/8/8/8/2R1K2R b Kkq - 0 1 ;depth 4 ;node_count 331476 ;eval 1020 ;time 1119.4971620000001 ;nps 296093.66
-r3k2r/8/8/8/8/8/8/R3K1R1 b Qkq - 0 1 ;depth 2 ;node_count 560 ;eval 500 ;time 1.91363 ;nps 292637.56
-r3k2r/8/8/8/8/8/8/R3K1R1 b Qkq - 0 1 ;depth 3 ;node_count 14167 ;eval 520 ;time 53.079898 ;nps 266899.53
-r3k2r/8/8/8/8/8/8/R3K1R1 b Qkq - 0 1 ;depth 4 ;node_count 334959 ;eval 1020 ;time 1128.741062 ;nps 296754.5
-1r2k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 2 ;node_count 567 ;eval 500 ;time 1.9781909999999998 ;nps 286625.5
-1r2k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 3 ;node_count 14662 ;eval 520 ;time 54.300453999999995 ;nps 270016.16
-1r2k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 4 ;node_count 343627 ;eval 1020 ;time 1167.3067910000002 ;nps 294375.9
-2r1k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 2 ;node_count 548 ;eval 500 ;time 1.9024109999999999 ;nps 288055.53
-2r1k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 3 ;node_count 14050 ;eval 520 ;time 52.245332 ;nps 268923.56
-2r1k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 4 ;node_count 326885 ;eval 1020 ;time 1112.037512 ;nps 293951.4
-r3k1r1/8/8/8/8/8/8/R3K2R b KQq - 0 1 ;depth 2 ;node_count 547 ;eval 500 ;time 1.91236 ;nps 286034
-r3k1r1/8/8/8/8/8/8/R3K2R b KQq - 0 1 ;depth 3 ;node_count 14126 ;eval 520 ;time 52.312692 ;nps 270030.06
-r3k1r1/8/8/8/8/8/8/R3K2R b KQq - 0 1 ;depth 4 ;node_count 330340 ;eval 1020 ;time 1121.983515 ;nps 294425
-8/1n4N1/2k5/8/8/5K2/1N4n1/8 w - - 0 1 ;depth 2 ;node_count 195 ;eval 55 ;time 0.844054 ;nps 231027.88
-8/1n4N1/2k5/8/8/5K2/1N4n1/8 w - - 0 1 ;depth 3 ;node_count 2955 ;eval 395 ;time 11.176409999999999 ;nps 264396.16
-8/1n4N1/2k5/8/8/5K2/1N4n1/8 w - - 0 1 ;depth 4 ;node_count 41630 ;eval 370 ;time 172.530789 ;nps 241290.27
-8/1k6/8/5N2/8/4n3/8/2K5 w - - 0 1 ;depth 2 ;node_count 156 ;eval 355 ;time 0.6479940000000001 ;nps 240742.97
-8/1k6/8/5N2/8/4n3/8/2K5 w - - 0 1 ;depth 3 ;node_count 1792 ;eval 385 ;time 6.609905 ;nps 271108.28
-8/1k6/8/5N2/8/4n3/8/2K5 w - - 0 1 ;depth 4 ;node_count 22326 ;eval 385 ;time 89.134449 ;nps 250475.55
-8/8/4k3/3Nn3/3nN3/4K3/8/8 w - - 0 1 ;depth 2 ;node_count 289 ;eval 360 ;time 1.284397 ;nps 225008.31
-8/8/4k3/3Nn3/3nN3/4K3/8/8 w - - 0 1 ;depth 3 ;node_count 4731 ;eval 680 ;time 18.026887 ;nps 262441.3
-8/8/4k3/3Nn3/3nN3/4K3/8/8 w - - 0 1 ;depth 4 ;node_count 78315 ;eval 700 ;time 318.578355 ;nps 245826.5
-K7/8/2n5/1n6/8/8/8/k6N w - - 0 1 ;depth 2 ;node_count 51 ;eval 410 ;time 0.21978199999999998 ;nps 232048.13
-K7/8/2n5/1n6/8/8/8/k6N w - - 0 1 ;depth 3 ;node_count 396 ;eval -5 ;time 1.727279 ;nps 229262.33
-K7/8/2n5/1n6/8/8/8/k6N w - - 0 1 ;depth 4 ;node_count 5697 ;eval 670 ;time 22.572991000000002 ;nps 252381.27
-k7/8/2N5/1N6/8/8/8/K6n w - - 0 1 ;depth 2 ;node_count 54 ;eval -45 ;time 0.406123 ;nps 132964.64
-k7/8/2N5/1N6/8/8/8/K6n w - - 0 1 ;depth 3 ;node_count 889 ;eval 410 ;time 3.298508 ;nps 269515.78
-k7/8/2N5/1N6/8/8/8/K6n w - - 0 1 ;depth 4 ;node_count 6799 ;eval 270 ;time 31.202438 ;nps 217899.64
-8/1n4N1/2k5/8/8/5K2/1N4n1/8 b - - 0 1 ;depth 2 ;node_count 193 ;eval 55 ;time 0.795744 ;nps 242540.31
-8/1n4N1/2k5/8/8/5K2/1N4n1/8 b - - 0 1 ;depth 3 ;node_count 3009 ;eval 370 ;time 12.283766 ;nps 244957.45
-8/1n4N1/2k5/8/8/5K2/1N4n1/8 b - - 0 1 ;depth 4 ;node_count 43048 ;eval 355 ;time 162.403874 ;nps 265067.56
-8/1k6/8/5N2/8/4n3/8/2K5 b - - 0 1 ;depth 2 ;node_count 180 ;eval 355 ;time 0.680644 ;nps 264455.44
-8/1k6/8/5N2/8/4n3/8/2K5 b - - 0 1 ;depth 3 ;node_count 2470 ;eval 375 ;time 9.797483 ;nps 252105.56
-8/1k6/8/5N2/8/4n3/8/2K5 b - - 0 1 ;depth 4 ;node_count 27110 ;eval 385 ;time 100.63197100000001 ;nps 269397.5
-8/8/3K4/3Nn3/3nN3/4k3/8/8 b - - 0 1 ;depth 2 ;node_count 68 ;eval 360 ;time 0.280171 ;nps 242708.92
-8/8/3K4/3Nn3/3nN3/4k3/8/8 b - - 0 1 ;depth 3 ;node_count 1186 ;eval 360 ;time 4.902067000000001 ;nps 241938.75
-8/8/3K4/3Nn3/3nN3/4k3/8/8 b - - 0 1 ;depth 4 ;node_count 17385 ;eval 690 ;time 67.0815 ;nps 259162.36
-K7/8/2n5/1n6/8/8/8/k6N b - - 0 1 ;depth 2 ;node_count 54 ;eval 410 ;time 0.390772 ;nps 138188
-K7/8/2n5/1n6/8/8/8/k6N b - - 0 1 ;depth 3 ;node_count 889 ;eval -20 ;time 3.62927 ;nps 244952.84
-K7/8/2n5/1n6/8/8/8/k6N b - - 0 1 ;depth 4 ;node_count 6799 ;eval 420 ;time 29.173907 ;nps 233050.72
-k7/8/2N5/1N6/8/8/8/K6n b - - 0 1 ;depth 2 ;node_count 51 ;eval -285 ;time 0.191331 ;nps 266553.78
-k7/8/2N5/1N6/8/8/8/K6n b - - 0 1 ;depth 3 ;node_count 396 ;eval 440 ;time 1.84517 ;nps 214614.38
-k7/8/2N5/1N6/8/8/8/K6n b - - 0 1 ;depth 4 ;node_count 5697 ;eval 50 ;time 20.396209 ;nps 279316.63
-B6b/8/8/8/2K5/4k3/8/b6B w - - 0 1 ;depth 2 ;node_count 278 ;eval 30 ;time 1.166326 ;nps 238355.31
-B6b/8/8/8/2K5/4k3/8/b6B w - - 0 1 ;depth 3 ;node_count 4885 ;eval 80 ;time 17.721516 ;nps 275653.63
-B6b/8/8/8/2K5/4k3/8/b6B w - - 0 1 ;depth 4 ;node_count 81663 ;eval 350 ;time 329.578371 ;nps 247780.22
-8/8/1B6/7b/7k/8/2B1b3/7K w - - 0 1 ;depth 2 ;node_count 316 ;eval 290 ;time 1.381267 ;nps 228775.47
-8/8/1B6/7b/7k/8/2B1b3/7K w - - 0 1 ;depth 3 ;node_count 6060 ;eval 410 ;time 21.949458 ;nps 276088.8
-8/8/1B6/7b/7k/8/2B1b3/7K w - - 0 1 ;depth 4 ;node_count 99398 ;eval 310 ;time 409.65416100000004 ;nps 242638.81
-k7/B7/1B6/1B6/8/8/8/K6b w - - 0 1 ;depth 2 ;node_count 144 ;eval -310 ;time 0.7685040000000001 ;nps 187377.03
-k7/B7/1B6/1B6/8/8/8/K6b w - - 0 1 ;depth 3 ;node_count 3386 ;eval 995 ;time 11.802453 ;nps 286889.5
-k7/B7/1B6/1B6/8/8/8/K6b w - - 0 1 ;depth 4 ;node_count 36341 ;eval 20 ;time 156.276309 ;nps 232543.25
-K7/b7/1b6/1b6/8/8/8/k6B w - - 0 1 ;depth 2 ;node_count 143 ;eval 1000 ;time 0.5880930000000001 ;nps 243158.81
-K7/b7/1b6/1b6/8/8/8/k6B w - - 0 1 ;depth 3 ;node_count 1559 ;eval -305 ;time 6.182173 ;nps 252176.7
-K7/b7/1b6/1b6/8/8/8/k6B w - - 0 1 ;depth 4 ;node_count 33346 ;eval 1010 ;time 129.89283700000001 ;nps 256719.31
-B6b/8/8/8/2K5/5k2/8/b6B b - - 0 1 ;depth 2 ;node_count 106 ;eval 10 ;time 0.42467299999999997 ;nps 249603.81
-B6b/8/8/8/2K5/5k2/8/b6B b - - 0 1 ;depth 3 ;node_count 1935 ;eval 50 ;time 7.808232 ;nps 247815.38
-B6b/8/8/8/2K5/5k2/8/b6B b - - 0 1 ;depth 4 ;node_count 33086 ;eval 40 ;time 120.629617 ;nps 274277.6
-8/8/1B6/7b/7k/8/2B1b3/7K b - - 0 1 ;depth 2 ;node_count 309 ;eval -30 ;time 1.1671559999999999 ;nps 264746.1
-8/8/1B6/7b/7k/8/2B1b3/7K b - - 0 1 ;depth 3 ;node_count 5442 ;eval 410 ;time 22.160449 ;nps 245572.64
-8/8/1B6/7b/7k/8/2B1b3/7K b - - 0 1 ;depth 4 ;node_count 99045 ;eval 310 ;time 359.69426999999996 ;nps 275358.84
-k7/B7/1B6/1B6/8/8/8/K6b b - - 0 1 ;depth 2 ;node_count 143 ;eval -630 ;time 0.517783 ;nps 276177.47
-k7/B7/1B6/1B6/8/8/8/K6b b - - 0 1 ;depth 3 ;node_count 1559 ;eval 720 ;time 6.678766 ;nps 233426.36
-k7/B7/1B6/1B6/8/8/8/K6b b - - 0 1 ;depth 4 ;node_count 33346 ;eval -280 ;time 116.429285 ;nps 286405.6
-K7/b7/1b6/1b6/8/8/8/k6B b - - 0 1 ;depth 2 ;node_count 144 ;eval 700 ;time 0.713284 ;nps 201883.13
-K7/b7/1b6/1b6/8/8/8/k6B b - - 0 1 ;depth 3 ;node_count 3386 ;eval -305 ;time 13.169521 ;nps 257108.81
-K7/b7/1b6/1b6/8/8/8/k6B b - - 0 1 ;depth 4 ;node_count 36341 ;eval 710 ;time 143.823601 ;nps 252677.58
-7k/RR6/8/8/8/8/rr6/7K w - - 0 1 ;depth 2 ;node_count 275 ;eval 510 ;time 1.2295260000000001 ;nps 223663.42
-7k/RR6/8/8/8/8/rr6/7K w - - 0 1 ;depth 3 ;node_count 5575 ;eval 1010 ;time 19.843927 ;nps 280942.38
-7k/RR6/8/8/8/8/rr6/7K w - - 0 1 ;depth 4 ;node_count 109917 ;eval 1020 ;time 433.150392 ;nps 253761.75
-R6r/8/8/2K5/5k2/8/8/r6R w - - 0 1 ;depth 2 ;node_count 1027 ;eval 510 ;time 3.832981 ;nps 267937.66
-R6r/8/8/2K5/5k2/8/8/r6R w - - 0 1 ;depth 3 ;node_count 30242 ;eval 1010 ;time 99.380843 ;nps 304304.13
-R6r/8/8/2K5/5k2/8/8/r6R w - - 0 1 ;depth 4 ;node_count 801703 ;eval 1015 ;time 2995.760508 ;nps 267612.5
-7k/RR6/8/8/8/8/rr6/7K b - - 0 1 ;depth 2 ;node_count 275 ;eval 510 ;time 1.080836 ;nps 254432.69
-7k/RR6/8/8/8/8/rr6/7K b - - 0 1 ;depth 3 ;node_count 5575 ;eval 510 ;time 22.199589 ;nps 251130.78
-7k/RR6/8/8/8/8/rr6/7K b - - 0 1 ;depth 4 ;node_count 109917 ;eval 1020 ;time 386.669853 ;nps 284265.75
-R6r/8/8/2K5/5k2/8/8/r6R b - - 0 1 ;depth 2 ;node_count 1027 ;eval 510 ;time 3.436959 ;nps 298810.66
-R6r/8/8/2K5/5k2/8/8/r6R b - - 0 1 ;depth 3 ;node_count 30254 ;eval 515 ;time 110.898251 ;nps 272808.63
-R6r/8/8/2K5/5k2/8/8/r6R b - - 0 1 ;depth 4 ;node_count 801622 ;eval 1015 ;time 2690.227951 ;nps 297975.5
-6kq/8/8/8/8/8/8/7K w - - 0 1 ;depth 2 ;node_count 36 ;eval 915 ;time 0.151091 ;nps 238267
-6kq/8/8/8/8/8/8/7K w - - 0 1 ;depth 3 ;node_count 179 ;eval -10 ;time 0.8730749999999999 ;nps 205022.48
-6kq/8/8/8/8/8/8/7K w - - 0 1 ;depth 4 ;node_count 3816 ;eval 955 ;time 14.200536 ;nps 268722.25
-6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 2 ;node_count 36 ;eval -880 ;time 0.136071 ;nps 264567.75
-6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 3 ;node_count 179 ;eval 905 ;time 0.9085449999999999 ;nps 197018.31
-6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 4 ;node_count 3816 ;eval 10 ;time 12.523417 ;nps 304709.16
-K7/8/8/3Q4/4q3/8/8/7k w - - 0 1 ;depth 2 ;node_count 35 ;eval 915 ;time 0.364632 ;nps 95987.19
-K7/8/8/3Q4/4q3/8/8/7k w - - 0 1 ;depth 3 ;node_count 530 ;eval 915 ;time 2.474224 ;nps 214208.58
-K7/8/8/3Q4/4q3/8/8/7k w - - 0 1 ;depth 4 ;node_count 8879 ;eval 915 ;time 38.971427000000006 ;nps 227833.6
-6qk/8/8/8/8/8/8/7K b - - 0 1 ;depth 2 ;node_count 43 ;eval 905 ;time 0.396532 ;nps 108440.18
-6qk/8/8/8/8/8/8/7K b - - 0 1 ;depth 3 ;node_count 1058 ;eval 10 ;time 4.064262 ;nps 260317.86
-6qk/8/8/8/8/8/8/7K b - - 0 1 ;depth 4 ;node_count 5225 ;eval 955 ;time 24.880692 ;nps 210002.2
-6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 2 ;node_count 36 ;eval -880 ;time 0.135711 ;nps 265269.6
-6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 3 ;node_count 179 ;eval 905 ;time 0.905575 ;nps 197664.47
-6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 4 ;node_count 3816 ;eval 10 ;time 12.510487000000001 ;nps 305024.1
-K7/8/8/3Q4/4q3/8/8/7k b - - 0 1 ;depth 2 ;node_count 35 ;eval 915 ;time 0.334592 ;nps 104605.01
-K7/8/8/3Q4/4q3/8/8/7k b - - 0 1 ;depth 3 ;node_count 530 ;eval 915 ;time 2.699254 ;nps 196350.55
-K7/8/8/3Q4/4q3/8/8/7k b - - 0 1 ;depth 4 ;node_count 8879 ;eval 915 ;time 35.220997 ;nps 252093.94
-8/8/8/8/8/K7/P7/k7 w - - 0 1 ;depth 2 ;node_count 7 ;eval 0 ;time 0.06694 ;nps 104571.26
-8/8/8/8/8/K7/P7/k7 w - - 0 1 ;depth 3 ;node_count 50 ;eval 135 ;time 0.249391 ;nps 200488.39
-8/8/8/8/8/K7/P7/k7 w - - 0 1 ;depth 4 ;node_count 249 ;eval 10 ;time 1.238487 ;nps 201051.77
-8/8/8/8/8/7K/7P/7k w - - 0 1 ;depth 2 ;node_count 7 ;eval 0 ;time 0.065551 ;nps 106787.08
-8/8/8/8/8/7K/7P/7k w - - 0 1 ;depth 3 ;node_count 50 ;eval 135 ;time 0.250681 ;nps 199456.69
-8/8/8/8/8/7K/7P/7k w - - 0 1 ;depth 4 ;node_count 249 ;eval 10 ;time 1.234587 ;nps 201686.88
-K7/p7/k7/8/8/8/8/8 w - - 0 1 ;depth 2 ;node_count 3 ;eval 125 ;time 0.03218 ;nps 93225.61
-K7/p7/k7/8/8/8/8/8 w - - 0 1 ;depth 3 ;node_count 15 ;eval 0 ;time 0.09639 ;nps 155617.8
-K7/p7/k7/8/8/8/8/8 w - - 0 1 ;depth 4 ;node_count 95 ;eval 135 ;time 0.463643 ;nps 204899.03
-7K/7p/7k/8/8/8/8/8 w - - 0 1 ;depth 2 ;node_count 3 ;eval 125 ;time 0.03196 ;nps 93867.336
-7K/7p/7k/8/8/8/8/8 w - - 0 1 ;depth 3 ;node_count 15 ;eval 0 ;time 0.090491 ;nps 165762.34
-7K/7p/7k/8/8/8/8/8 w - - 0 1 ;depth 4 ;node_count 95 ;eval 135 ;time 0.471443 ;nps 201508.98
-8/2k1p3/3pP3/3P2K1/8/8/8/8 w - - 0 1 ;depth 2 ;node_count 35 ;eval -5 ;time 0.23064099999999998 ;nps 151750.98
-8/2k1p3/3pP3/3P2K1/8/8/8/8 w - - 0 1 ;depth 3 ;node_count 245 ;eval 85 ;time 1.255646 ;nps 195118.69
-8/2k1p3/3pP3/3P2K1/8/8/8/8 w - - 0 1 ;depth 4 ;node_count 1336 ;eval -5 ;time 7.4119 ;nps 180250.67
-8/8/8/8/8/K7/P7/k7 b - - 0 1 ;depth 2 ;node_count 3 ;eval -115 ;time 0.031149999999999997 ;nps 96308.19
-8/8/8/8/8/K7/P7/k7 b - - 0 1 ;depth 3 ;node_count 15 ;eval 125 ;time 0.09282 ;nps 161603.11
-8/8/8/8/8/K7/P7/k7 b - - 0 1 ;depth 4 ;node_count 95 ;eval 10 ;time 0.436323 ;nps 217728.61
-8/8/8/8/8/7K/7P/7k b - - 0 1 ;depth 2 ;node_count 3 ;eval -115 ;time 0.03102 ;nps 96711.8
-8/8/8/8/8/7K/7P/7k b - - 0 1 ;depth 3 ;node_count 15 ;eval 125 ;time 0.093901 ;nps 159742.7
-8/8/8/8/8/7K/7P/7k b - - 0 1 ;depth 4 ;node_count 95 ;eval 10 ;time 0.42748200000000003 ;nps 222231.58
-K7/p7/k7/8/8/8/8/8 b - - 0 1 ;depth 2 ;node_count 7 ;eval 125 ;time 0.065551 ;nps 106787.08
-K7/p7/k7/8/8/8/8/8 b - - 0 1 ;depth 3 ;node_count 50 ;eval 10 ;time 0.280181 ;nps 178456.06
-K7/p7/k7/8/8/8/8/8 b - - 0 1 ;depth 4 ;node_count 249 ;eval 135 ;time 1.187246 ;nps 209729.08
-7K/7p/7k/8/8/8/8/8 b - - 0 1 ;depth 2 ;node_count 7 ;eval 125 ;time 0.065901 ;nps 106219.94
-7K/7p/7k/8/8/8/8/8 b - - 0 1 ;depth 3 ;node_count 50 ;eval 10 ;time 0.267961 ;nps 186594.31
-7K/7p/7k/8/8/8/8/8 b - - 0 1 ;depth 4 ;node_count 249 ;eval 135 ;time 1.205156 ;nps 206612.25
-8/2k1p3/3pP3/3P2K1/8/8/8/8 b - - 0 1 ;depth 2 ;node_count 35 ;eval -5 ;time 0.22561099999999998 ;nps 155134.28
-8/2k1p3/3pP3/3P2K1/8/8/8/8 b - - 0 1 ;depth 3 ;node_count 217 ;eval 85 ;time 1.211026 ;nps 179186.9
-8/2k1p3/3pP3/3P2K1/8/8/8/8 b - - 0 1 ;depth 4 ;node_count 1308 ;eval -5 ;time 6.562345 ;nps 199319
-8/8/8/8/8/4k3/4P3/4K3 w - - 0 1 ;depth 2 ;node_count 8 ;eval -120 ;time 0.05903 ;nps 135524.31
-8/8/8/8/8/4k3/4P3/4K3 w - - 0 1 ;depth 3 ;node_count 52 ;eval 180 ;time 0.25249099999999997 ;nps 205947.94
-8/8/8/8/8/4k3/4P3/4K3 w - - 0 1 ;depth 4 ;node_count 334 ;eval -50 ;time 1.5288579999999998 ;nps 218463.72
-4k3/4p3/4K3/8/8/8/8/8 b - - 0 1 ;depth 2 ;node_count 8 ;eval 140 ;time 0.057781 ;nps 138453.81
-4k3/4p3/4K3/8/8/8/8/8 b - - 0 1 ;depth 3 ;node_count 52 ;eval -120 ;time 0.275751 ;nps 188575.92
-4k3/4p3/4K3/8/8/8/8/8 b - - 0 1 ;depth 4 ;node_count 334 ;eval 180 ;time 1.4443570000000001 ;nps 231244.77
-8/8/7k/7p/7P/7K/8/8 w - - 0 1 ;depth 2 ;node_count 9 ;eval 40 ;time 0.078881 ;nps 114095.914
-8/8/7k/7p/7P/7K/8/8 w - - 0 1 ;depth 3 ;node_count 66 ;eval 50 ;time 0.327992 ;nps 201224.42
-8/8/7k/7p/7P/7K/8/8 w - - 0 1 ;depth 4 ;node_count 426 ;eval 60 ;time 2.085491 ;nps 204268.44
-8/8/k7/p7/P7/K7/8/8 w - - 0 1 ;depth 2 ;node_count 9 ;eval 40 ;time 0.077931 ;nps 115486.77
-8/8/k7/p7/P7/K7/8/8 w - - 0 1 ;depth 3 ;node_count 66 ;eval 50 ;time 0.336532 ;nps 196118.05
-8/8/k7/p7/P7/K7/8/8 w - - 0 1 ;depth 4 ;node_count 426 ;eval 60 ;time 2.087061 ;nps 204114.78
-8/8/3k4/3p4/3P4/3K4/8/8 w - - 0 1 ;depth 2 ;node_count 25 ;eval 20 ;time 0.15402100000000002 ;nps 162315.53
-8/8/3k4/3p4/3P4/3K4/8/8 w - - 0 1 ;depth 3 ;node_count 205 ;eval 50 ;time 0.913835 ;nps 224329.34
-8/8/3k4/3p4/3P4/3K4/8/8 w - - 0 1 ;depth 4 ;node_count 1499 ;eval 60 ;time 6.979857 ;nps 214760.84
-8/3k4/3p4/8/3P4/3K4/8/8 w - - 0 1 ;depth 2 ;node_count 61 ;eval 40 ;time 0.30852199999999996 ;nps 197716.86
-8/3k4/3p4/8/3P4/3K4/8/8 w - - 0 1 ;depth 3 ;node_count 544 ;eval 70 ;time 2.270392 ;nps 239606.2
-8/3k4/3p4/8/3P4/3K4/8/8 w - - 0 1 ;depth 4 ;node_count 3757 ;eval 80 ;time 17.743765000000003 ;nps 211736.34
-8/8/3k4/3p4/8/3P4/3K4/8 w - - 0 1 ;depth 2 ;node_count 61 ;eval 40 ;time 0.30675199999999997 ;nps 198857.7
-8/8/3k4/3p4/8/3P4/3K4/8 w - - 0 1 ;depth 3 ;node_count 472 ;eval 80 ;time 2.063161 ;nps 228775.17
-8/8/3k4/3p4/8/3P4/3K4/8 w - - 0 1 ;depth 4 ;node_count 3685 ;eval 90 ;time 16.812739 ;nps 219179.05
-k7/8/3p4/8/3P4/8/8/7K w - - 0 1 ;depth 2 ;node_count 15 ;eval 0 ;time 0.11134 ;nps 134722.47
-k7/8/3p4/8/3P4/8/8/7K w - - 0 1 ;depth 3 ;node_count 105 ;eval 35 ;time 0.513793 ;nps 204362.45
-k7/8/3p4/8/3P4/8/8/7K w - - 0 1 ;depth 4 ;node_count 639 ;eval 50 ;time 3.176837 ;nps 201143.47
-8/8/7k/7p/7P/7K/8/8 b - - 0 1 ;depth 2 ;node_count 9 ;eval 40 ;time 0.076321 ;nps 117922.984
-8/8/7k/7p/7P/7K/8/8 b - - 0 1 ;depth 3 ;node_count 66 ;eval 50 ;time 0.349242 ;nps 188980.7
-8/8/7k/7p/7P/7K/8/8 b - - 0 1 ;depth 4 ;node_count 426 ;eval 60 ;time 1.954081 ;nps 218005.3
-8/8/k7/p7/P7/K7/8/8 b - - 0 1 ;depth 2 ;node_count 9 ;eval 40 ;time 0.08262 ;nps 108932.46
-8/8/k7/p7/P7/K7/8/8 b - - 0 1 ;depth 3 ;node_count 66 ;eval 50 ;time 0.35230100000000003 ;nps 187339.8
-8/8/k7/p7/P7/K7/8/8 b - - 0 1 ;depth 4 ;node_count 426 ;eval 60 ;time 1.94974 ;nps 218490.67
-8/8/3k4/3p4/3P4/3K4/8/8 b - - 0 1 ;depth 2 ;node_count 25 ;eval 20 ;time 0.14657099999999998 ;nps 170565.8
-8/8/3k4/3p4/3P4/3K4/8/8 b - - 0 1 ;depth 3 ;node_count 205 ;eval 30 ;time 0.9865659999999999 ;nps 207791.47
-8/8/3k4/3p4/3P4/3K4/8/8 b - - 0 1 ;depth 4 ;node_count 1499 ;eval 60 ;time 6.4968639999999995 ;nps 230726.7
-8/3k4/3p4/8/3P4/3K4/8/8 b - - 0 1 ;depth 2 ;node_count 61 ;eval 30 ;time 0.28390099999999996 ;nps 214863.63
-8/3k4/3p4/8/3P4/3K4/8/8 b - - 0 1 ;depth 3 ;node_count 472 ;eval 60 ;time 2.235471 ;nps 211141.19
-8/3k4/3p4/8/3P4/3K4/8/8 b - - 0 1 ;depth 4 ;node_count 3685 ;eval 80 ;time 15.494762 ;nps 237822.3
-8/8/3k4/3p4/8/3P4/3K4/8 b - - 0 1 ;depth 2 ;node_count 61 ;eval 40 ;time 0.284402 ;nps 214485.13
-8/8/3k4/3p4/8/3P4/3K4/8 b - - 0 1 ;depth 3 ;node_count 544 ;eval 50 ;time 2.498723 ;nps 217711.2
-8/8/3k4/3p4/8/3P4/3K4/8 b - - 0 1 ;depth 4 ;node_count 3757 ;eval 90 ;time 16.477708 ;nps 228005.02
-k7/8/3p4/8/3P4/8/8/7K b - - 0 1 ;depth 2 ;node_count 15 ;eval 0 ;time 0.106121 ;nps 141348.08
-k7/8/3p4/8/3P4/8/8/7K b - - 0 1 ;depth 3 ;node_count 104 ;eval 70 ;time 0.5429630000000001 ;nps 191541.6
-k7/8/3p4/8/3P4/8/8/7K b - - 0 1 ;depth 4 ;node_count 641 ;eval 50 ;time 2.974346 ;nps 215509.56
-7k/3p4/8/8/3P4/8/8/K7 w - - 0 1 ;depth 2 ;node_count 19 ;eval 0 ;time 0.123091 ;nps 154357.34
-7k/3p4/8/8/3P4/8/8/K7 w - - 0 1 ;depth 3 ;node_count 136 ;eval 55 ;time 0.639474 ;nps 212674.8
-7k/3p4/8/8/3P4/8/8/K7 w - - 0 1 ;depth 4 ;node_count 856 ;eval 50 ;time 4.171042 ;nps 205224.5
-7k/8/8/3p4/8/8/3P4/K7 w - - 0 1 ;depth 2 ;node_count 19 ;eval 50 ;time 0.136311 ;nps 139387.14
-7k/8/8/3p4/8/8/3P4/K7 w - - 0 1 ;depth 3 ;node_count 135 ;eval 10 ;time 0.652404 ;nps 206927
-7k/8/8/3p4/8/8/3P4/K7 w - - 0 1 ;depth 4 ;node_count 851 ;eval 95 ;time 4.173422 ;nps 203909.4
-k7/8/8/7p/6P1/8/8/K7 w - - 0 1 ;depth 2 ;node_count 22 ;eval 105 ;time 0.14114 ;nps 155873.6
-k7/8/8/7p/6P1/8/8/K7 w - - 0 1 ;depth 3 ;node_count 161 ;eval 115 ;time 0.734913 ;nps 219073.55
-k7/8/8/7p/6P1/8/8/K7 w - - 0 1 ;depth 4 ;node_count 1038 ;eval 155 ;time 4.926916 ;nps 210679.45
-k7/8/7p/8/8/6P1/8/K7 w - - 0 1 ;depth 2 ;node_count 16 ;eval 20 ;time 0.113731 ;nps 140682.84
-k7/8/7p/8/8/6P1/8/K7 w - - 0 1 ;depth 3 ;node_count 117 ;eval 105 ;time 0.5606129999999999 ;nps 208700.13
-k7/8/7p/8/8/6P1/8/K7 w - - 0 1 ;depth 4 ;node_count 754 ;eval 110 ;time 3.652499 ;nps 206434
-k7/8/8/6p1/7P/8/8/K7 w - - 0 1 ;depth 2 ;node_count 22 ;eval 105 ;time 0.14089100000000002 ;nps 156149.08
-k7/8/8/6p1/7P/8/8/K7 w - - 0 1 ;depth 3 ;node_count 161 ;eval 115 ;time 0.742574 ;nps 216813.4
-k7/8/8/6p1/7P/8/8/K7 w - - 0 1 ;depth 4 ;node_count 1038 ;eval 155 ;time 4.921816 ;nps 210897.77
-k7/8/6p1/8/8/7P/8/K7 w - - 0 1 ;depth 2 ;node_count 16 ;eval 5 ;time 0.11408 ;nps 140252.45
-k7/8/6p1/8/8/7P/8/K7 w - - 0 1 ;depth 3 ;node_count 117 ;eval 105 ;time 0.551953 ;nps 211974.56
-k7/8/6p1/8/8/7P/8/K7 w - - 0 1 ;depth 4 ;node_count 754 ;eval 110 ;time 3.665879 ;nps 205680.55
-k7/8/8/3p4/4p3/8/8/7K w - - 0 1 ;depth 2 ;node_count 15 ;eval 255 ;time 0.100091 ;nps 149863.63
-k7/8/8/3p4/4p3/8/8/7K w - - 0 1 ;depth 3 ;node_count 99 ;eval -235 ;time 0.469033 ;nps 211072.56
-k7/8/8/3p4/4p3/8/8/7K w - - 0 1 ;depth 4 ;node_count 672 ;eval 310 ;time 3.2705569999999997 ;nps 205469.6
-k7/8/3p4/8/8/4P3/8/7K w - - 0 1 ;depth 2 ;node_count 16 ;eval 20 ;time 0.11347 ;nps 141006.44
-k7/8/3p4/8/8/4P3/8/7K w - - 0 1 ;depth 3 ;node_count 117 ;eval 125 ;time 0.5568329999999999 ;nps 210116.86
-k7/8/3p4/8/8/4P3/8/7K w - - 0 1 ;depth 4 ;node_count 754 ;eval 130 ;time 3.650239 ;nps 206561.81
-7k/3p4/8/8/3P4/8/8/K7 b - - 0 1 ;depth 2 ;node_count 19 ;eval 0 ;time 0.13117099999999998 ;nps 144849.1
-7k/3p4/8/8/3P4/8/8/K7 b - - 0 1 ;depth 3 ;node_count 136 ;eval 90 ;time 0.701724 ;nps 193808.39
-7k/3p4/8/8/3P4/8/8/K7 b - - 0 1 ;depth 4 ;node_count 856 ;eval 50 ;time 3.913201 ;nps 218746.75
-7k/8/8/3p4/8/8/3P4/K7 b - - 0 1 ;depth 2 ;node_count 19 ;eval 50 ;time 0.116111 ;nps 163636.52
-7k/8/8/3p4/8/8/3P4/K7 b - - 0 1 ;depth 3 ;node_count 136 ;eval 40 ;time 0.6834239999999999 ;nps 198997.98
-7k/8/8/3p4/8/8/3P4/K7 b - - 0 1 ;depth 4 ;node_count 848 ;eval 95 ;time 3.8607899999999997 ;nps 219644.17
-k7/8/8/7p/6P1/8/8/K7 b - - 0 1 ;depth 2 ;node_count 22 ;eval 105 ;time 0.140721 ;nps 156337.72
-k7/8/8/7p/6P1/8/8/K7 b - - 0 1 ;depth 3 ;node_count 161 ;eval 145 ;time 0.789614 ;nps 203897.1
-k7/8/8/7p/6P1/8/8/K7 b - - 0 1 ;depth 4 ;node_count 1038 ;eval 155 ;time 4.5929150000000005 ;nps 226000.27
-k7/8/7p/8/8/6P1/8/K7 b - - 0 1 ;depth 2 ;node_count 16 ;eval 20 ;time 0.10853 ;nps 147424.67
-k7/8/7p/8/8/6P1/8/K7 b - - 0 1 ;depth 3 ;node_count 117 ;eval 40 ;time 0.597813 ;nps 195713.38
-k7/8/7p/8/8/6P1/8/K7 b - - 0 1 ;depth 4 ;node_count 754 ;eval 105 ;time 3.3944579999999998 ;nps 222126.77
-k7/8/8/6p1/7P/8/8/K7 b - - 0 1 ;depth 2 ;node_count 22 ;eval 105 ;time 0.134511 ;nps 163555.39
-k7/8/8/6p1/7P/8/8/K7 b - - 0 1 ;depth 3 ;node_count 161 ;eval 145 ;time 0.8035749999999999 ;nps 200354.67
-k7/8/8/6p1/7P/8/8/K7 b - - 0 1 ;depth 4 ;node_count 1038 ;eval 155 ;time 4.604624 ;nps 225425.58
-k7/8/6p1/8/8/7P/8/K7 b - - 0 1 ;depth 2 ;node_count 16 ;eval 5 ;time 0.10822999999999999 ;nps 147833.31
-k7/8/6p1/8/8/7P/8/K7 b - - 0 1 ;depth 3 ;node_count 117 ;eval 60 ;time 0.601514 ;nps 194509.19
-k7/8/6p1/8/8/7P/8/K7 b - - 0 1 ;depth 4 ;node_count 754 ;eval 105 ;time 3.395428 ;nps 222063.31
-k7/8/8/3p4/4p3/8/8/7K b - - 0 1 ;depth 2 ;node_count 15 ;eval 255 ;time 0.114611 ;nps 130877.49
-k7/8/8/3p4/4p3/8/8/7K b - - 0 1 ;depth 3 ;node_count 117 ;eval -195 ;time 0.614973 ;nps 190252.25
-k7/8/8/3p4/4p3/8/8/7K b - - 0 1 ;depth 4 ;node_count 686 ;eval 310 ;time 3.120626 ;nps 219827.69
-k7/8/3p4/8/8/4P3/8/7K b - - 0 1 ;depth 2 ;node_count 16 ;eval 20 ;time 0.10853099999999999 ;nps 147423.31
-k7/8/3p4/8/8/4P3/8/7K b - - 0 1 ;depth 3 ;node_count 117 ;eval 60 ;time 0.5989739999999999 ;nps 195334.02
-k7/8/3p4/8/8/4P3/8/7K b - - 0 1 ;depth 4 ;node_count 754 ;eval 125 ;time 3.408398 ;nps 221218.3
-7k/8/8/p7/1P6/8/8/7K w - - 0 1 ;depth 2 ;node_count 22 ;eval 105 ;time 0.142641 ;nps 154233.36
-7k/8/8/p7/1P6/8/8/7K w - - 0 1 ;depth 3 ;node_count 161 ;eval 115 ;time 0.737674 ;nps 218253.6
-7k/8/8/p7/1P6/8/8/7K w - - 0 1 ;depth 4 ;node_count 1038 ;eval 155 ;time 4.972727 ;nps 208738.58
-7k/8/p7/8/8/1P6/8/7K w - - 0 1 ;depth 2 ;node_count 16 ;eval 20 ;time 0.11439099999999999 ;nps 139871.14
-7k/8/p7/8/8/1P6/8/7K w - - 0 1 ;depth 3 ;node_count 117 ;eval 105 ;time 0.553173 ;nps 211507.06
-7k/8/p7/8/8/1P6/8/7K w - - 0 1 ;depth 4 ;node_count 754 ;eval 110 ;time 3.66948 ;nps 205478.7
-7k/8/8/1p6/P7/8/8/7K w - - 0 1 ;depth 2 ;node_count 22 ;eval 105 ;time 0.141011 ;nps 156016.2
-7k/8/8/1p6/P7/8/8/7K w - - 0 1 ;depth 3 ;node_count 161 ;eval 115 ;time 0.7403139999999999 ;nps 217475.28
-7k/8/8/1p6/P7/8/8/7K w - - 0 1 ;depth 4 ;node_count 1038 ;eval 155 ;time 4.958226 ;nps 209349.06
-7k/8/1p6/8/8/P7/8/7K w - - 0 1 ;depth 2 ;node_count 16 ;eval 5 ;time 0.11415 ;nps 140166.45
-7k/8/1p6/8/8/P7/8/7K w - - 0 1 ;depth 3 ;node_count 117 ;eval 105 ;time 0.559083 ;nps 209271.25
-7k/8/1p6/8/8/P7/8/7K w - - 0 1 ;depth 4 ;node_count 754 ;eval 110 ;time 3.6577189999999997 ;nps 206139.4
-k7/7p/8/8/8/8/6P1/K7 w - - 0 1 ;depth 2 ;node_count 25 ;eval 20 ;time 0.159961 ;nps 156288.1
-k7/7p/8/8/8/8/6P1/K7 w - - 0 1 ;depth 3 ;node_count 186 ;eval 105 ;time 0.847924 ;nps 219359.28
-k7/7p/8/8/8/8/6P1/K7 w - - 0 1 ;depth 4 ;node_count 1221 ;eval 105 ;time 5.834771 ;nps 209262.72
-k7/6p1/8/8/8/8/7P/K7 w - - 0 1 ;depth 2 ;node_count 25 ;eval 20 ;time 0.173131 ;nps 144399.33
-k7/6p1/8/8/8/8/7P/K7 w - - 0 1 ;depth 3 ;node_count 186 ;eval 105 ;time 0.853014 ;nps 218050.34
-k7/6p1/8/8/8/8/7P/K7 w - - 0 1 ;depth 4 ;node_count 1221 ;eval 105 ;time 5.83763 ;nps 209160.22
-3k4/3pp3/8/8/8/8/3PP3/3K4 w - - 0 1 ;depth 2 ;node_count 49 ;eval 40 ;time 0.273221 ;nps 179342
-3k4/3pp3/8/8/8/8/3PP3/3K4 w - - 0 1 ;depth 3 ;node_count 427 ;eval 125 ;time 1.902721 ;nps 224415.45
-3k4/3pp3/8/8/8/8/3PP3/3K4 w - - 0 1 ;depth 4 ;node_count 3329 ;eval 125 ;time 15.865253999999998 ;nps 209829.61
-7k/8/8/p7/1P6/8/8/7K b - - 0 1 ;depth 2 ;node_count 22 ;eval 105 ;time 0.135931 ;nps 161846.81
-7k/8/8/p7/1P6/8/8/7K b - - 0 1 ;depth 3 ;node_count 161 ;eval 145 ;time 0.7938850000000001 ;nps 202800.16
-7k/8/8/p7/1P6/8/8/7K b - - 0 1 ;depth 4 ;node_count 1038 ;eval 155 ;time 4.610224 ;nps 225151.75
-7k/8/p7/8/8/1P6/8/7K b - - 0 1 ;depth 2 ;node_count 16 ;eval 20 ;time 0.10875 ;nps 147126.44
-7k/8/p7/8/8/1P6/8/7K b - - 0 1 ;depth 3 ;node_count 117 ;eval 40 ;time 0.592274 ;nps 197543.7
-7k/8/p7/8/8/1P6/8/7K b - - 0 1 ;depth 4 ;node_count 754 ;eval 105 ;time 3.411118 ;nps 221041.9
-7k/8/8/1p6/P7/8/8/7K b - - 0 1 ;depth 2 ;node_count 22 ;eval 105 ;time 0.134751 ;nps 163264.1
-7k/8/8/1p6/P7/8/8/7K b - - 0 1 ;depth 3 ;node_count 161 ;eval 145 ;time 0.802434 ;nps 200639.55
-7k/8/8/1p6/P7/8/8/7K b - - 0 1 ;depth 4 ;node_count 1038 ;eval 155 ;time 4.611784 ;nps 225075.6
-7k/8/1p6/8/8/P7/8/7K b - - 0 1 ;depth 2 ;node_count 16 ;eval 5 ;time 0.10862999999999999 ;nps 147288.97
-7k/8/1p6/8/8/P7/8/7K b - - 0 1 ;depth 3 ;node_count 117 ;eval 60 ;time 0.610414 ;nps 191673.19
-7k/8/1p6/8/8/P7/8/7K b - - 0 1 ;depth 4 ;node_count 754 ;eval 105 ;time 3.408218 ;nps 221229.98
-k7/7p/8/8/8/8/6P1/K7 b - - 0 1 ;depth 2 ;node_count 25 ;eval 20 ;time 0.14497100000000002 ;nps 172448.28
-k7/7p/8/8/8/8/6P1/K7 b - - 0 1 ;depth 3 ;node_count 186 ;eval 55 ;time 0.9078750000000001 ;nps 204874.02
-k7/7p/8/8/8/8/6P1/K7 b - - 0 1 ;depth 4 ;node_count 1221 ;eval 105 ;time 5.422409 ;nps 225176.67
-k7/6p1/8/8/8/8/7P/K7 b - - 0 1 ;depth 2 ;node_count 25 ;eval 20 ;time 0.145491 ;nps 171831.94
-k7/6p1/8/8/8/8/7P/K7 b - - 0 1 ;depth 3 ;node_count 186 ;eval 45 ;time 0.9151050000000001 ;nps 203255.36
-k7/6p1/8/8/8/8/7P/K7 b - - 0 1 ;depth 4 ;node_count 1221 ;eval 105 ;time 5.430258 ;nps 224851.19
-3k4/3pp3/8/8/8/8/3PP3/3K4 b - - 0 1 ;depth 2 ;node_count 49 ;eval 40 ;time 0.24820099999999998 ;nps 197420.64
-3k4/3pp3/8/8/8/8/3PP3/3K4 b - - 0 1 ;depth 3 ;node_count 427 ;eval 60 ;time 2.0529509999999997 ;nps 207993.28
-3k4/3pp3/8/8/8/8/3PP3/3K4 b - - 0 1 ;depth 4 ;node_count 3329 ;eval 125 ;time 14.711027999999999 ;nps 226292.81
-8/Pk6/8/8/8/8/6Kp/8 w - - 0 1 ;depth 2 ;node_count 97 ;eval 770 ;time 0.47782199999999997 ;nps 203004.47
-8/Pk6/8/8/8/8/6Kp/8 w - - 0 1 ;depth 3 ;node_count 984 ;eval 920 ;time 3.968561 ;nps 247948.81
-8/Pk6/8/8/8/8/6Kp/8 w - - 0 1 ;depth 4 ;node_count 9032 ;eval 940 ;time 39.800531 ;nps 226931.64
-n1n5/1Pk5/8/8/8/8/5Kp1/5N1N w - - 0 1 ;depth 2 ;node_count 421 ;eval 1050 ;time 1.8455089999999998 ;nps 228121.34
-n1n5/1Pk5/8/8/8/8/5Kp1/5N1N w - - 0 1 ;depth 3 ;node_count 7842 ;eval 1320 ;time 29.592757000000002 ;nps 264997.28
-n1n5/1Pk5/8/8/8/8/5Kp1/5N1N w - - 0 1 ;depth 4 ;node_count 132450 ;eval 1340 ;time 554.892766 ;nps 238694.77
-8/PPPk4/8/8/8/8/4Kppp/8 w - - 0 1 ;depth 2 ;node_count 270 ;eval 760 ;time 1.252567 ;nps 215557.33
-8/PPPk4/8/8/8/8/4Kppp/8 w - - 0 1 ;depth 3 ;node_count 4969 ;eval 1500 ;time 19.272202 ;nps 257832.5
-8/PPPk4/8/8/8/8/4Kppp/8 w - - 0 1 ;depth 4 ;node_count 84324 ;eval 1520 ;time 368.464404 ;nps 228852.5
-n1n5/PPPk4/8/8/8/8/4Kppp/5N1N w - - 0 1 ;depth 2 ;node_count 496 ;eval 1050 ;time 2.209122 ;nps 224523.6
-n1n5/PPPk4/8/8/8/8/4Kppp/5N1N w - - 0 1 ;depth 3 ;node_count 9979 ;eval 1705 ;time 39.692291 ;nps 251409.02
-n1n5/PPPk4/8/8/8/8/4Kppp/5N1N w - - 0 1 ;depth 4 ;node_count 192817 ;eval 1750 ;time 841.5254199999999 ;nps 229127.95
-8/Pk6/8/8/8/8/6Kp/8 b - - 0 1 ;depth 2 ;node_count 97 ;eval 770 ;time 0.428352 ;nps 226449.28
-8/Pk6/8/8/8/8/6Kp/8 b - - 0 1 ;depth 3 ;node_count 984 ;eval 780 ;time 4.342872 ;nps 226578.17
-8/Pk6/8/8/8/8/6Kp/8 b - - 0 1 ;depth 4 ;node_count 9032 ;eval 930 ;time 36.417293 ;nps 248014.05
-n1n5/1Pk5/8/8/8/8/5Kp1/5N1N b - - 0 1 ;depth 2 ;node_count 421 ;eval 1050 ;time 1.654339 ;nps 254482.3
-n1n5/1Pk5/8/8/8/8/5Kp1/5N1N b - - 0 1 ;depth 3 ;node_count 7842 ;eval 1070 ;time 32.698153 ;nps 239830.06
-n1n5/1Pk5/8/8/8/8/5Kp1/5N1N b - - 0 1 ;depth 4 ;node_count 132450 ;eval 1340 ;time 503.097834 ;nps 263268.88
-8/PPPk4/8/8/8/8/4Kppp/8 b - - 0 1 ;depth 2 ;node_count 270 ;eval 760 ;time 1.122666 ;nps 240498.95
-8/PPPk4/8/8/8/8/4Kppp/8 b - - 0 1 ;depth 3 ;node_count 4969 ;eval 780 ;time 21.519654 ;nps 230905.2
-8/PPPk4/8/8/8/8/4Kppp/8 b - - 0 1 ;depth 4 ;node_count 84324 ;eval 1520 ;time 331.040012 ;nps 254724.5
-n1n5/PPPk4/8/8/8/8/4Kppp/5N1N b - - 0 1 ;depth 2 ;node_count 496 ;eval 1050 ;time 2.0014109999999996 ;nps 247825.16
-n1n5/PPPk4/8/8/8/8/4Kppp/5N1N b - - 0 1 ;depth 3 ;node_count 9979 ;eval 1070 ;time 43.42559 ;nps 229795.38
-n1n5/PPPk4/8/8/8/8/4Kppp/5N1N b - - 0 1 ;depth 4 ;node_count 192817 ;eval 1725 ;time 772.114583 ;nps 249725.89
+rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 ;depth 2 ;bm f2f3 ;node_count 400 ;eval 70 ;time 2.906263 ;nps 137633.8
+rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 ;depth 3 ;bm e2e4 ;node_count 9302 ;eval 320 ;time 60.608184 ;nps 153477.63
+rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 ;depth 4 ;bm e2e3 ;node_count 206583 ;eval 930 ;time 1420.023091 ;nps 145478.63
+rnbqkbnr/pppp1pp1/8/3Pp2p/3Q4/8/PPP1PPPP/RNB1KBNR w KQkq e6 0 1 ;depth 2 ;bm f2f3 ;node_count 1307 ;eval 910 ;time 8.490559999999999 ;nps 153935.67
+rnbqkbnr/pppp1pp1/8/3Pp2p/3Q4/8/PPP1PPPP/RNB1KBNR w KQkq e6 0 1 ;depth 3 ;bm d5e6 ;node_count 53152 ;eval 1055 ;time 297.14936400000005 ;nps 178873
+rnbqkbnr/pppp1pp1/8/3Pp2p/3Q4/8/PPP1PPPP/RNB1KBNR w KQkq e6 0 1 ;depth 4 ;bm a2a4 ;node_count 1602802 ;eval 1395 ;time 9596.455707000001 ;nps 167020.2
+r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 ;depth 2 ;bm f3d3 ;node_count 2039 ;eval 820 ;time 11.069161 ;nps 184205.47
+r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 ;depth 3 ;bm f3f6 ;node_count 99901 ;eval 1365 ;time 481.943582 ;nps 207287.75
+r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 ;depth 4 ;bm e5g4 ;node_count 4185504 ;eval 1345 ;time 22987.061750999997 ;nps 182080.86
+4k3/8/8/8/8/8/8/4K2R w K - 0 1 ;depth 2 ;bm h1h6 ;node_count 66 ;eval -465 ;time 0.398263 ;nps 165719.64
+4k3/8/8/8/8/8/8/4K2R w K - 0 1 ;depth 3 ;bm e1f2 ;node_count 1263 ;eval 560 ;time 4.173584 ;nps 302617.6
+4k3/8/8/8/8/8/8/4K2R w K - 0 1 ;depth 4 ;bm h1h6 ;node_count 8322 ;eval 60 ;time 38.124601 ;nps 218284.25
+4k3/8/8/8/8/8/8/R3K3 w Q - 0 1 ;depth 2 ;bm a1a6 ;node_count 71 ;eval -465 ;time 0.42666299999999996 ;nps 166407.69
+4k3/8/8/8/8/8/8/R3K3 w Q - 0 1 ;depth 3 ;bm e1f2 ;node_count 1358 ;eval 560 ;time 4.479027 ;nps 303190.84
+4k3/8/8/8/8/8/8/R3K3 w Q - 0 1 ;depth 4 ;bm e1c1 ;node_count 8984 ;eval 60 ;time 40.953134000000006 ;nps 219372.7
+4k2r/8/8/8/8/8/8/4K3 w k - 0 1 ;depth 2 ;bm e1f1 ;node_count 75 ;eval 530 ;time 0.309892 ;nps 242019.8
+4k2r/8/8/8/8/8/8/4K3 w k - 0 1 ;depth 3 ;bm e1f2 ;node_count 534 ;eval -435 ;time 2.203058 ;nps 242390.34
+4k2r/8/8/8/8/8/8/4K3 w k - 0 1 ;depth 4 ;bm e1f2 ;node_count 8824 ;eval 560 ;time 32.802798 ;nps 269001.44
+r3k3/8/8/8/8/8/8/4K3 w q - 0 1 ;depth 2 ;bm e1f1 ;node_count 80 ;eval 530 ;time 0.327073 ;nps 244593.72
+r3k3/8/8/8/8/8/8/4K3 w q - 0 1 ;depth 3 ;bm e1f2 ;node_count 573 ;eval -435 ;time 2.370309 ;nps 241740.64
+r3k3/8/8/8/8/8/8/4K3 w q - 0 1 ;depth 4 ;bm e1f2 ;node_count 9470 ;eval 560 ;time 35.112826999999996 ;nps 269702
+4k3/8/8/8/8/8/8/R3K2R w KQ - 0 1 ;depth 2 ;bm h1h6 ;node_count 112 ;eval -965 ;time 0.686996 ;nps 163028.61
+4k3/8/8/8/8/8/8/R3K2R w KQ - 0 1 ;depth 3 ;bm e1f2 ;node_count 3301 ;eval 1060 ;time 10.455015999999999 ;nps 315733.63
+4k3/8/8/8/8/8/8/R3K2R w KQ - 0 1 ;depth 4 ;bm e1c1 ;node_count 21246 ;eval -440 ;time 99.520033 ;nps 213484.66
+r3k2r/8/8/8/8/8/8/4K3 w kq - 0 1 ;depth 2 ;bm e1f1 ;node_count 130 ;eval 1030 ;time 0.49382400000000004 ;nps 263251.7
+r3k2r/8/8/8/8/8/8/4K3 w kq - 0 1 ;depth 3 ;bm e1f2 ;node_count 912 ;eval -935 ;time 3.8027209999999996 ;nps 239828.27
+r3k2r/8/8/8/8/8/8/4K3 w kq - 0 1 ;depth 4 ;bm e1f2 ;node_count 23092 ;eval 1060 ;time 83.633622 ;nps 276109.06
+8/8/8/8/8/8/6k1/4K2R w K - 0 1 ;depth 2 ;bm h1h3 ;node_count 38 ;eval 0 ;time 0.26469200000000004 ;nps 143563.08
+8/8/8/8/8/8/6k1/4K2R w K - 0 1 ;depth 3 ;bm h1h7 ;node_count 602 ;eval 545 ;time 2.093088 ;nps 287613.3
+8/8/8/8/8/8/6k1/4K2R w K - 0 1 ;depth 4 ;bm h1h4 ;node_count 2821 ;eval 70 ;time 14.309087 ;nps 197147.45
+8/8/8/8/8/8/1k6/R3K3 w Q - 0 1 ;depth 2 ;bm a1a3 ;node_count 65 ;eval 0 ;time 0.389334 ;nps 166951.77
+8/8/8/8/8/8/1k6/R3K3 w Q - 0 1 ;depth 3 ;bm a1a7 ;node_count 1083 ;eval 545 ;time 3.6562 ;nps 296209.2
+8/8/8/8/8/8/1k6/R3K3 w Q - 0 1 ;depth 4 ;bm a1a4 ;node_count 5656 ;eval 70 ;time 27.614876 ;nps 204817.14
+4k2r/6K1/8/8/8/8/8/8 w k - 0 1 ;depth 2 ;bm g7g6 ;node_count 32 ;eval 510 ;time 0.148701 ;nps 215196.94
+4k2r/6K1/8/8/8/8/8/8 w k - 0 1 ;depth 3 ;bm g7h8 ;node_count 166 ;eval 10 ;time 0.792207 ;nps 209541.19
+4k2r/6K1/8/8/8/8/8/8 w k - 0 1 ;depth 4 ;bm g7g6 ;node_count 2239 ;eval 550 ;time 8.590351 ;nps 260641.27
+r3k3/1K6/8/8/8/8/8/8 w q - 0 1 ;depth 2 ;bm b7c7 ;node_count 49 ;eval 510 ;time 0.213922 ;nps 229055.45
+r3k3/1K6/8/8/8/8/8/8 w q - 0 1 ;depth 3 ;bm b7a8 ;node_count 292 ;eval 10 ;time 1.30529 ;nps 223705.08
+r3k3/1K6/8/8/8/8/8/8 w q - 0 1 ;depth 4 ;bm b7c7 ;node_count 4283 ;eval 550 ;time 16.201132 ;nps 264364.25
+r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1 ;depth 2 ;bm h1h6 ;node_count 568 ;eval 505 ;time 2.246479 ;nps 252840.11
+r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1 ;depth 3 ;bm h1h8 ;node_count 14312 ;eval 970 ;time 47.431388 ;nps 301741.13
+r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1 ;depth 4 ;bm h1h2 ;node_count 328658 ;eval 1010 ;time 1267.5523170000001 ;nps 259285.55
+r3k2r/8/8/8/8/8/8/1R2K2R w Kkq - 0 1 ;depth 2 ;bm h1h2 ;node_count 567 ;eval 505 ;time 2.257509 ;nps 251161.8
+r3k2r/8/8/8/8/8/8/1R2K2R w Kkq - 0 1 ;depth 3 ;bm h1h8 ;node_count 14662 ;eval 970 ;time 48.091423 ;nps 304877.66
+r3k2r/8/8/8/8/8/8/1R2K2R w Kkq - 0 1 ;depth 4 ;bm h1h2 ;node_count 343627 ;eval 1010 ;time 1329.0379990000001 ;nps 258553.17
+r3k2r/8/8/8/8/8/8/2R1K2R w Kkq - 0 1 ;depth 2 ;bm h1h2 ;node_count 548 ;eval 505 ;time 2.158418 ;nps 253889.66
+r3k2r/8/8/8/8/8/8/2R1K2R w Kkq - 0 1 ;depth 3 ;bm h1h8 ;node_count 14050 ;eval 970 ;time 46.201747000000005 ;nps 304101.06
+r3k2r/8/8/8/8/8/8/2R1K2R w Kkq - 0 1 ;depth 4 ;bm h1h2 ;node_count 326885 ;eval 1010 ;time 1264.065419 ;nps 258598.17
+r3k2r/8/8/8/8/8/8/R3K1R1 w Qkq - 0 1 ;depth 2 ;bm a1a2 ;node_count 547 ;eval 505 ;time 2.167878 ;nps 252320.47
+r3k2r/8/8/8/8/8/8/R3K1R1 w Qkq - 0 1 ;depth 3 ;bm a1a8 ;node_count 14126 ;eval 970 ;time 46.437409 ;nps 304194.4
+r3k2r/8/8/8/8/8/8/R3K1R1 w Qkq - 0 1 ;depth 4 ;bm a1a2 ;node_count 330340 ;eval 1010 ;time 1276.799634 ;nps 258725.02
+1r2k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 2 ;bm h1h2 ;node_count 583 ;eval 505 ;time 2.257518 ;nps 258248.22
+1r2k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 3 ;bm h1h8 ;node_count 14835 ;eval 970 ;time 49.353483 ;nps 300586.7
+1r2k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 4 ;bm h1h2 ;node_count 349540 ;eval 1005 ;time 1336.818764 ;nps 261471.5
+2r1k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 2 ;bm h1h2 ;node_count 560 ;eval 505 ;time 2.1899580000000003 ;nps 255712.67
+2r1k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 3 ;bm h1h8 ;node_count 14152 ;eval 970 ;time 47.006534 ;nps 301064.53
+2r1k2r/8/8/8/8/8/8/R3K2R w KQk - 0 1 ;depth 4 ;bm h1h2 ;node_count 331476 ;eval 1005 ;time 1291.960868 ;nps 256568.14
+r3k1r1/8/8/8/8/8/8/R3K2R w KQq - 0 1 ;depth 2 ;bm h1h6 ;node_count 560 ;eval 505 ;time 2.173998 ;nps 257589.94
+r3k1r1/8/8/8/8/8/8/R3K2R w KQq - 0 1 ;depth 3 ;bm a1a8 ;node_count 14167 ;eval 970 ;time 47.034574 ;nps 301203.97
+r3k1r1/8/8/8/8/8/8/R3K2R w KQq - 0 1 ;depth 4 ;bm h1h8 ;node_count 334959 ;eval 1005 ;time 1283.305047 ;nps 261012.77
+4k3/8/8/8/8/8/8/4K2R b K - 0 1 ;depth 2 ;bm e8f7 ;node_count 75 ;eval -465 ;time 0.276582 ;nps 271167.3
+4k3/8/8/8/8/8/8/4K2R b K - 0 1 ;depth 3 ;bm e8f8 ;node_count 534 ;eval 530 ;time 2.4170200000000004 ;nps 220933.22
+4k3/8/8/8/8/8/8/4K2R b K - 0 1 ;depth 4 ;bm e8f7 ;node_count 8824 ;eval -420 ;time 28.982826 ;nps 304456.16
+4k3/8/8/8/8/8/8/R3K3 b Q - 0 1 ;depth 2 ;bm e8f7 ;node_count 80 ;eval -465 ;time 0.283293 ;nps 282393.16
+4k3/8/8/8/8/8/8/R3K3 b Q - 0 1 ;depth 3 ;bm e8f8 ;node_count 573 ;eval 530 ;time 2.589041 ;nps 221317.47
+4k3/8/8/8/8/8/8/R3K3 b Q - 0 1 ;depth 4 ;bm e8f7 ;node_count 9470 ;eval -435 ;time 30.999883 ;nps 305485.03
+4k2r/8/8/8/8/8/8/4K3 b k - 0 1 ;depth 2 ;bm e8f7 ;node_count 66 ;eval 530 ;time 0.367053 ;nps 179810.55
+4k2r/8/8/8/8/8/8/4K3 b k - 0 1 ;depth 3 ;bm e8g8 ;node_count 1263 ;eval -450 ;time 4.758248 ;nps 265433.84
+4k2r/8/8/8/8/8/8/4K3 b k - 0 1 ;depth 4 ;bm e8f7 ;node_count 8322 ;eval 560 ;time 34.490692 ;nps 241282.48
+r3k3/8/8/8/8/8/8/4K3 b q - 0 1 ;depth 2 ;bm e8f7 ;node_count 71 ;eval 530 ;time 0.39506399999999997 ;nps 179717.72
+r3k3/8/8/8/8/8/8/4K3 b q - 0 1 ;depth 3 ;bm e8f8 ;node_count 1358 ;eval -465 ;time 5.102762 ;nps 266130.38
+r3k3/8/8/8/8/8/8/4K3 b q - 0 1 ;depth 4 ;bm e8f7 ;node_count 8984 ;eval 560 ;time 37.216454000000006 ;nps 241398.61
+4k3/8/8/8/8/8/8/R3K2R b KQ - 0 1 ;depth 2 ;bm e8f7 ;node_count 130 ;eval -965 ;time 0.427804 ;nps 303877.47
+4k3/8/8/8/8/8/8/R3K2R b KQ - 0 1 ;depth 3 ;bm e8f8 ;node_count 912 ;eval 1030 ;time 4.181184 ;nps 218120.03
+4k3/8/8/8/8/8/8/R3K2R b KQ - 0 1 ;depth 4 ;bm e8f7 ;node_count 23092 ;eval -920 ;time 73.55073 ;nps 313960.2
+r3k2r/8/8/8/8/8/8/4K3 b kq - 0 1 ;depth 2 ;bm e8f7 ;node_count 112 ;eval 1030 ;time 0.628145 ;nps 178302.78
+r3k2r/8/8/8/8/8/8/4K3 b kq - 0 1 ;depth 3 ;bm e8g8 ;node_count 3301 ;eval -950 ;time 11.944897 ;nps 276352.3
+r3k2r/8/8/8/8/8/8/4K3 b kq - 0 1 ;depth 4 ;bm e8f7 ;node_count 21246 ;eval 1060 ;time 90.571839 ;nps 234576.22
+8/8/8/8/8/8/6k1/4K2R b K - 0 1 ;depth 2 ;bm g2h1 ;node_count 32 ;eval -20 ;time 0.132931 ;nps 240726.39
+8/8/8/8/8/8/6k1/4K2R b K - 0 1 ;depth 3 ;bm g2g3 ;node_count 166 ;eval 520 ;time 0.849687 ;nps 195366.06
+8/8/8/8/8/8/6k1/4K2R b K - 0 1 ;depth 4 ;bm g2h1 ;node_count 2239 ;eval 10 ;time 7.635553 ;nps 293233.5
+8/8/8/8/8/8/1k6/R3K3 b Q - 0 1 ;depth 2 ;bm b2a1 ;node_count 49 ;eval -20 ;time 0.187622 ;nps 261163.4
+8/8/8/8/8/8/1k6/R3K3 b Q - 0 1 ;depth 3 ;bm b2c3 ;node_count 292 ;eval 520 ;time 1.405721 ;nps 207722.58
+8/8/8/8/8/8/1k6/R3K3 b Q - 0 1 ;depth 4 ;bm b2a1 ;node_count 4283 ;eval 10 ;time 14.253426 ;nps 300489.16
+4k2r/6K1/8/8/8/8/8/8 b k - 0 1 ;depth 2 ;bm h8h2 ;node_count 38 ;eval 515 ;time 0.251542 ;nps 151068.22
+4k2r/6K1/8/8/8/8/8/8 b k - 0 1 ;depth 3 ;bm h8h7 ;node_count 602 ;eval 0 ;time 2.3673 ;nps 254298.14
+4k2r/6K1/8/8/8/8/8/8 b k - 0 1 ;depth 4 ;bm e8e7 ;node_count 2821 ;eval 550 ;time 13.319669 ;nps 211792.05
+r3k3/1K6/8/8/8/8/8/8 b q - 0 1 ;depth 2 ;bm a8a2 ;node_count 65 ;eval 515 ;time 0.359613 ;nps 180749.86
+r3k3/1K6/8/8/8/8/8/8 b q - 0 1 ;depth 3 ;bm a8c8 ;node_count 1083 ;eval 0 ;time 4.121224 ;nps 262786
+r3k3/1K6/8/8/8/8/8/8 b q - 0 1 ;depth 4 ;bm e8f7 ;node_count 5656 ;eval 550 ;time 25.486918 ;nps 221917.77
+r3k2r/8/8/8/8/8/8/R3K2R b KQkq - 0 1 ;depth 2 ;bm h8h1 ;node_count 568 ;eval 470 ;time 1.9795559999999999 ;nps 286933.03
+r3k2r/8/8/8/8/8/8/R3K2R b KQkq - 0 1 ;depth 3 ;bm h8h7 ;node_count 14312 ;eval 510 ;time 53.700179 ;nps 266516.8
+r3k2r/8/8/8/8/8/8/R3K2R b KQkq - 0 1 ;depth 4 ;bm h8h1 ;node_count 328658 ;eval 1000 ;time 1115.968732 ;nps 294504.66
+r3k2r/8/8/8/8/8/8/1R2K2R b Kkq - 0 1 ;depth 2 ;bm h8h1 ;node_count 583 ;eval 470 ;time 1.994686 ;nps 292276.6
+r3k2r/8/8/8/8/8/8/1R2K2R b Kkq - 0 1 ;depth 3 ;bm h8h7 ;node_count 14835 ;eval 510 ;time 56.026607 ;nps 264784.9
+r3k2r/8/8/8/8/8/8/1R2K2R b Kkq - 0 1 ;depth 4 ;bm h8h1 ;node_count 349540 ;eval 1000 ;time 1175.067424 ;nps 297463.78
+r3k2r/8/8/8/8/8/8/2R1K2R b Kkq - 0 1 ;depth 2 ;bm h8h1 ;node_count 560 ;eval 470 ;time 1.9072959999999999 ;nps 293609.38
+r3k2r/8/8/8/8/8/8/2R1K2R b Kkq - 0 1 ;depth 3 ;bm h8h7 ;node_count 14152 ;eval 510 ;time 53.311434999999996 ;nps 265459
+r3k2r/8/8/8/8/8/8/2R1K2R b Kkq - 0 1 ;depth 4 ;bm h8h1 ;node_count 331476 ;eval 1000 ;time 1116.286014 ;nps 296945.4
+r3k2r/8/8/8/8/8/8/R3K1R1 b Qkq - 0 1 ;depth 2 ;bm a8a1 ;node_count 560 ;eval 470 ;time 1.934156 ;nps 289531.97
+r3k2r/8/8/8/8/8/8/R3K1R1 b Qkq - 0 1 ;depth 3 ;bm a8a7 ;node_count 14167 ;eval 510 ;time 53.403916 ;nps 265280.16
+r3k2r/8/8/8/8/8/8/R3K1R1 b Qkq - 0 1 ;depth 4 ;bm a8a1 ;node_count 334959 ;eval 970 ;time 1125.8762339999998 ;nps 297509.63
+1r2k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 2 ;bm h8h1 ;node_count 567 ;eval 470 ;time 1.962116 ;nps 288973.75
+1r2k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 3 ;bm h8h7 ;node_count 14662 ;eval 505 ;time 54.509045 ;nps 268982.88
+1r2k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 4 ;bm h8h1 ;node_count 343627 ;eval 1000 ;time 1166.212613 ;nps 294652.1
+2r1k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 2 ;bm h8h1 ;node_count 548 ;eval 470 ;time 1.891355 ;nps 289739.38
+2r1k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 3 ;bm h8h7 ;node_count 14050 ;eval 505 ;time 52.380658 ;nps 268228.78
+2r1k2r/8/8/8/8/8/8/R3K2R b KQk - 0 1 ;depth 4 ;bm h8h1 ;node_count 326885 ;eval 1000 ;time 1110.191436 ;nps 294440.22
+r3k1r1/8/8/8/8/8/8/R3K2R b KQq - 0 1 ;depth 2 ;bm a8a1 ;node_count 547 ;eval 470 ;time 1.895926 ;nps 288513.38
+r3k1r1/8/8/8/8/8/8/R3K2R b KQq - 0 1 ;depth 3 ;bm g8g1 ;node_count 14126 ;eval 505 ;time 52.69232 ;nps 268084.6
+r3k1r1/8/8/8/8/8/8/R3K2R b KQq - 0 1 ;depth 4 ;bm a8a1 ;node_count 330340 ;eval 970 ;time 1192.237926 ;nps 277075.56
+8/1n4N1/2k5/8/8/5K2/1N4n1/8 w - - 0 1 ;depth 2 ;bm f3g4 ;node_count 195 ;eval 65 ;time 0.938358 ;nps 207809.81
+8/1n4N1/2k5/8/8/5K2/1N4n1/8 w - - 0 1 ;depth 3 ;bm g7e6 ;node_count 2955 ;eval 345 ;time 12.246039999999999 ;nps 241302.5
+8/1n4N1/2k5/8/8/5K2/1N4n1/8 w - - 0 1 ;depth 4 ;bm g7e8 ;node_count 41630 ;eval 370 ;time 192.899295 ;nps 215812.1
+8/1k6/8/5N2/8/4n3/8/2K5 w - - 0 1 ;depth 2 ;bm c1b2 ;node_count 156 ;eval 335 ;time 0.731986 ;nps 213118.83
+8/1k6/8/5N2/8/4n3/8/2K5 w - - 0 1 ;depth 3 ;bm c1d2 ;node_count 1792 ;eval 415 ;time 7.291678999999999 ;nps 245759.58
+8/1k6/8/5N2/8/4n3/8/2K5 w - - 0 1 ;depth 4 ;bm c1b2 ;node_count 22326 ;eval 405 ;time 99.95235600000001 ;nps 223366.42
+8/8/4k3/3Nn3/3nN3/4K3/8/8 w - - 0 1 ;depth 2 ;bm e3f2 ;node_count 289 ;eval 380 ;time 1.4317410000000002 ;nps 201852.16
+8/8/4k3/3Nn3/3nN3/4K3/8/8 w - - 0 1 ;depth 3 ;bm e3d4 ;node_count 4731 ;eval 720 ;time 19.736901 ;nps 239703.28
+8/8/4k3/3Nn3/3nN3/4K3/8/8 w - - 0 1 ;depth 4 ;bm e3f2 ;node_count 78315 ;eval 750 ;time 355.67510400000003 ;nps 220186.9
+K7/8/2n5/1n6/8/8/8/k6N w - - 0 1 ;depth 2 ;bm a8b7 ;node_count 51 ;eval 380 ;time 0.238502 ;nps 213834.69
+K7/8/2n5/1n6/8/8/8/k6N w - - 0 1 ;depth 3 ;bm a8b7 ;node_count 396 ;eval 50 ;time 1.883055 ;nps 210296.56
+K7/8/2n5/1n6/8/8/8/k6N w - - 0 1 ;depth 4 ;bm h1g3 ;node_count 5697 ;eval 670 ;time 25.245925999999997 ;nps 225660.17
+k7/8/2N5/1N6/8/8/8/K6n w - - 0 1 ;depth 2 ;bm c6b8 ;node_count 54 ;eval -35 ;time 0.467194 ;nps 115583.68
+k7/8/2N5/1N6/8/8/8/K6n w - - 0 1 ;depth 3 ;bm a1b2 ;node_count 889 ;eval 435 ;time 3.6388100000000003 ;nps 244310.64
+k7/8/2N5/1N6/8/8/8/K6n w - - 0 1 ;depth 4 ;bm c6b8 ;node_count 6799 ;eval 320 ;time 34.831005 ;nps 195199.66
+8/1n4N1/2k5/8/8/5K2/1N4n1/8 b - - 0 1 ;depth 2 ;bm b7d6 ;node_count 193 ;eval 65 ;time 0.874347 ;nps 220736.16
+8/1n4N1/2k5/8/8/5K2/1N4n1/8 b - - 0 1 ;depth 3 ;bm g2f4 ;node_count 3009 ;eval 340 ;time 13.705402 ;nps 219548.47
+8/1n4N1/2k5/8/8/5K2/1N4n1/8 b - - 0 1 ;depth 4 ;bm g2f4 ;node_count 43048 ;eval 385 ;time 178.643429 ;nps 240971.64
+8/1k6/8/5N2/8/4n3/8/2K5 b - - 0 1 ;depth 2 ;bm e3f5 ;node_count 180 ;eval 335 ;time 0.766787 ;nps 234745.77
+8/1k6/8/5N2/8/4n3/8/2K5 b - - 0 1 ;depth 3 ;bm e3c2 ;node_count 2470 ;eval 385 ;time 10.9392 ;nps 225793.48
+8/1k6/8/5N2/8/4n3/8/2K5 b - - 0 1 ;depth 4 ;bm b7c6 ;node_count 27110 ;eval 405 ;time 110.447242 ;nps 245456.56
+8/8/3K4/3Nn3/3nN3/4k3/8/8 b - - 0 1 ;depth 2 ;bm e3e4 ;node_count 68 ;eval 390 ;time 0.315633 ;nps 215440.08
+8/8/3K4/3Nn3/3nN3/4k3/8/8 b - - 0 1 ;depth 3 ;bm e3e2 ;node_count 1186 ;eval 410 ;time 5.449263999999999 ;nps 217644.08
+8/8/3K4/3Nn3/3nN3/4k3/8/8 b - - 0 1 ;depth 4 ;bm e3e4 ;node_count 17385 ;eval 760 ;time 73.614901 ;nps 236161.42
+K7/8/2n5/1n6/8/8/8/k6N b - - 0 1 ;depth 2 ;bm a1b2 ;node_count 54 ;eval 380 ;time 0.417563 ;nps 129321.805
+K7/8/2n5/1n6/8/8/8/k6N b - - 0 1 ;depth 3 ;bm c6b8 ;node_count 889 ;eval 0 ;time 3.9442019999999998 ;nps 225394.14
+K7/8/2n5/1n6/8/8/8/k6N b - - 0 1 ;depth 4 ;bm a1b2 ;node_count 6799 ;eval 450 ;time 30.969344 ;nps 219539.69
+k7/8/2N5/1N6/8/8/8/K6n b - - 0 1 ;depth 2 ;bm h1g3 ;node_count 51 ;eval -285 ;time 0.204782 ;nps 249045.33
+k7/8/2N5/1N6/8/8/8/K6n b - - 0 1 ;depth 3 ;bm a8b7 ;node_count 396 ;eval 405 ;time 1.9658060000000002 ;nps 201444.1
+k7/8/2N5/1N6/8/8/8/K6n b - - 0 1 ;depth 4 ;bm a8b7 ;node_count 5697 ;eval 70 ;time 21.494355 ;nps 265046.34
+B6b/8/8/8/2K5/4k3/8/b6B w - - 0 1 ;depth 2 ;bm c4b5 ;node_count 278 ;eval 70 ;time 1.24234 ;nps 223771.27
+B6b/8/8/8/2K5/4k3/8/b6B w - - 0 1 ;depth 3 ;bm a8d5 ;node_count 4885 ;eval 100 ;time 18.504672 ;nps 263987.38
+B6b/8/8/8/2K5/4k3/8/b6B w - - 0 1 ;depth 4 ;bm c4d5 ;node_count 81663 ;eval 320 ;time 333.424323 ;nps 244922.14
+8/8/1B6/7b/7k/8/2B1b3/7K w - - 0 1 ;depth 2 ;bm c2g6 ;node_count 316 ;eval 360 ;time 1.380001 ;nps 228985.34
+8/8/1B6/7b/7k/8/2B1b3/7K w - - 0 1 ;depth 3 ;bm h1h2 ;node_count 6060 ;eval 350 ;time 21.960469 ;nps 275950.4
+8/8/1B6/7b/7k/8/2B1b3/7K w - - 0 1 ;depth 4 ;bm b6d8 ;node_count 99398 ;eval 410 ;time 411.701792 ;nps 241432.03
+k7/B7/1B6/1B6/8/8/8/K6b w - - 0 1 ;depth 2 ;bm b5c6 ;node_count 144 ;eval -310 ;time 0.775617 ;nps 185658.64
+k7/B7/1B6/1B6/8/8/8/K6b w - - 0 1 ;depth 3 ;bm a1b2 ;node_count 3386 ;eval 1005 ;time 11.778326 ;nps 287477.2
+k7/B7/1B6/1B6/8/8/8/K6b w - - 0 1 ;depth 4 ;bm b6d8 ;node_count 36341 ;eval 40 ;time 157.296764 ;nps 231034.63
+K7/b7/1b6/1b6/8/8/8/k6B w - - 0 1 ;depth 2 ;bm h1c6 ;node_count 143 ;eval 1000 ;time 0.596984 ;nps 239537.4
+K7/b7/1b6/1b6/8/8/8/k6B w - - 0 1 ;depth 3 ;bm a8b7 ;node_count 1559 ;eval -280 ;time 6.14569 ;nps 253673.72
+K7/b7/1b6/1b6/8/8/8/k6B w - - 0 1 ;depth 4 ;bm h1b7 ;node_count 33346 ;eval 1030 ;time 130.434055 ;nps 255654.1
+B6b/8/8/8/2K5/5k2/8/b6B b - - 0 1 ;depth 2 ;bm f3f4 ;node_count 106 ;eval 40 ;time 0.418933 ;nps 253023.75
+B6b/8/8/8/2K5/5k2/8/b6B b - - 0 1 ;depth 3 ;bm f3f2 ;node_count 1935 ;eval 100 ;time 7.868404000000001 ;nps 245920.27
+B6b/8/8/8/2K5/5k2/8/b6B b - - 0 1 ;depth 4 ;bm f3f4 ;node_count 33086 ;eval 90 ;time 120.514334 ;nps 274539.97
+8/8/1B6/7b/7k/8/2B1b3/7K b - - 0 1 ;depth 2 ;bm h4g5 ;node_count 309 ;eval 40 ;time 1.16502 ;nps 265231.5
+8/8/1B6/7b/7k/8/2B1b3/7K b - - 0 1 ;depth 3 ;bm e2d3 ;node_count 5442 ;eval 330 ;time 22.233022000000002 ;nps 244771.05
+8/8/1B6/7b/7k/8/2B1b3/7K b - - 0 1 ;depth 4 ;bm h4g5 ;node_count 99045 ;eval 410 ;time 367.670703 ;nps 269385.06
+k7/B7/1B6/1B6/8/8/8/K6b b - - 0 1 ;depth 2 ;bm h1c6 ;node_count 143 ;eval -630 ;time 0.5277240000000001 ;nps 270974.97
+k7/B7/1B6/1B6/8/8/8/K6b b - - 0 1 ;depth 3 ;bm a8b7 ;node_count 1559 ;eval 695 ;time 6.712715 ;nps 232245.81
+k7/B7/1B6/1B6/8/8/8/K6b b - - 0 1 ;depth 4 ;bm a8b7 ;node_count 33346 ;eval -260 ;time 121.333931 ;nps 274828.3
+K7/b7/1b6/1b6/8/8/8/k6B b - - 0 1 ;depth 2 ;bm a1b2 ;node_count 144 ;eval 690 ;time 0.710586 ;nps 202649.64
+K7/b7/1b6/1b6/8/8/8/k6B b - - 0 1 ;depth 3 ;bm b5c6 ;node_count 3386 ;eval -305 ;time 13.250168 ;nps 255543.94
+K7/b7/1b6/1b6/8/8/8/k6B b - - 0 1 ;depth 4 ;bm a1b2 ;node_count 36341 ;eval 750 ;time 142.77795600000002 ;nps 254528.1
+7k/RR6/8/8/8/8/rr6/7K w - - 0 1 ;depth 2 ;bm a7a6 ;node_count 275 ;eval 510 ;time 1.1970500000000002 ;nps 229731.42
+7k/RR6/8/8/8/8/rr6/7K w - - 0 1 ;depth 3 ;bm a7a2 ;node_count 5575 ;eval 1025 ;time 19.59555 ;nps 284503.38
+7k/RR6/8/8/8/8/rr6/7K w - - 0 1 ;depth 4 ;bm a7a8 ;node_count 109917 ;eval 1030 ;time 433.663122 ;nps 253461.72
+R6r/8/8/2K5/5k2/8/8/r6R w - - 0 1 ;depth 2 ;bm c5b6 ;node_count 1027 ;eval 540 ;time 3.8767519999999998 ;nps 264912.47
+R6r/8/8/2K5/5k2/8/8/r6R w - - 0 1 ;depth 3 ;bm a8h8 ;node_count 30242 ;eval 1040 ;time 102.384586 ;nps 295376.5
+R6r/8/8/2K5/5k2/8/8/r6R w - - 0 1 ;depth 4 ;bm c5b6 ;node_count 801703 ;eval 1060 ;time 3130.108075 ;nps 256126.3
+7k/RR6/8/8/8/8/rr6/7K b - - 0 1 ;depth 2 ;bm b2b7 ;node_count 275 ;eval 510 ;time 1.180649 ;nps 232922.73
+7k/RR6/8/8/8/8/rr6/7K b - - 0 1 ;depth 3 ;bm b2b6 ;node_count 5575 ;eval 510 ;time 24.623870999999998 ;nps 226406.31
+7k/RR6/8/8/8/8/rr6/7K b - - 0 1 ;depth 4 ;bm a2a7 ;node_count 109917 ;eval 1010 ;time 424.68426900000003 ;nps 258820.52
+R6r/8/8/2K5/5k2/8/8/r6R b - - 0 1 ;depth 2 ;bm h8a8 ;node_count 1027 ;eval 540 ;time 3.75462 ;nps 273529.7
+R6r/8/8/2K5/5k2/8/8/r6R b - - 0 1 ;depth 3 ;bm f4g5 ;node_count 30254 ;eval 560 ;time 117.56785 ;nps 257332.25
+R6r/8/8/2K5/5k2/8/8/r6R b - - 0 1 ;depth 4 ;bm h8a8 ;node_count 801622 ;eval 1050 ;time 2683.8820619999997 ;nps 298680.03
+6kq/8/8/8/8/8/8/7K w - - 0 1 ;depth 2 ;bm h1g2 ;node_count 36 ;eval 915 ;time 0.153181 ;nps 235016.1
+6kq/8/8/8/8/8/8/7K w - - 0 1 ;depth 3 ;bm h1g2 ;node_count 179 ;eval 0 ;time 0.857897 ;nps 208649.75
+6kq/8/8/8/8/8/8/7K w - - 0 1 ;depth 4 ;bm h1g2 ;node_count 3816 ;eval 955 ;time 14.270817 ;nps 267398.84
+6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 2 ;bm h1g2 ;node_count 36 ;eval -880 ;time 0.145482 ;nps 247453.3
+6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 3 ;bm h1g2 ;node_count 179 ;eval 905 ;time 0.911487 ;nps 196382.39
+6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 4 ;bm h1g2 ;node_count 3816 ;eval 20 ;time 12.583133 ;nps 303263.1
+K7/8/8/3Q4/4q3/8/8/7k w - - 0 1 ;depth 2 ;bm a8b8 ;node_count 35 ;eval 915 ;time 0.374993 ;nps 93335.08
+K7/8/8/3Q4/4q3/8/8/7k w - - 0 1 ;depth 3 ;bm a8a7 ;node_count 530 ;eval 915 ;time 2.4887300000000003 ;nps 212960.03
+K7/8/8/3Q4/4q3/8/8/7k w - - 0 1 ;depth 4 ;bm a8b8 ;node_count 8879 ;eval 915 ;time 39.2068 ;nps 226465.81
+6qk/8/8/8/8/8/8/7K b - - 0 1 ;depth 2 ;bm g8e6 ;node_count 43 ;eval 905 ;time 0.382303 ;nps 112476.23
+6qk/8/8/8/8/8/8/7K b - - 0 1 ;depth 3 ;bm g8g2 ;node_count 1058 ;eval 0 ;time 4.0882130000000005 ;nps 258792.78
+6qk/8/8/8/8/8/8/7K b - - 0 1 ;depth 4 ;bm g8e6 ;node_count 5225 ;eval 955 ;time 24.456619 ;nps 213643.6
+6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 2 ;bm h1g2 ;node_count 36 ;eval -880 ;time 0.137351 ;nps 262102.2
+6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 3 ;bm h1g2 ;node_count 179 ;eval 905 ;time 0.925507 ;nps 193407.5
+6KQ/8/8/8/8/8/8/7k b - - 0 1 ;depth 4 ;bm h1g2 ;node_count 3816 ;eval 20 ;time 12.577102 ;nps 303408.53
+K7/8/8/3Q4/4q3/8/8/7k b - - 0 1 ;depth 2 ;bm e4d5 ;node_count 35 ;eval 915 ;time 0.345583 ;nps 101278.13
+K7/8/8/3Q4/4q3/8/8/7k b - - 0 1 ;depth 3 ;bm h1h2 ;node_count 530 ;eval 915 ;time 2.7380120000000003 ;nps 193571.11
+K7/8/8/3Q4/4q3/8/8/7k b - - 0 1 ;depth 4 ;bm h1h2 ;node_count 8879 ;eval 915 ;time 35.196507000000004 ;nps 252269.36
+8/8/8/8/8/K7/P7/k7 w - - 0 1 ;depth 2 ;bm a3a4 ;node_count 7 ;eval 0 ;time 0.067651 ;nps 103472.234
+8/8/8/8/8/K7/P7/k7 w - - 0 1 ;depth 3 ;bm a3b4 ;node_count 50 ;eval 175 ;time 0.24638200000000002 ;nps 202936.9
+8/8/8/8/8/K7/P7/k7 w - - 0 1 ;depth 4 ;bm a3b4 ;node_count 249 ;eval 20 ;time 1.2540710000000002 ;nps 198553.34
+8/8/8/8/8/7K/7P/7k w - - 0 1 ;depth 2 ;bm h3h4 ;node_count 7 ;eval 0 ;time 0.06685100000000001 ;nps 104710.48
+8/8/8/8/8/7K/7P/7k w - - 0 1 ;depth 3 ;bm h3g4 ;node_count 50 ;eval 175 ;time 0.247162 ;nps 202296.47
+8/8/8/8/8/7K/7P/7k w - - 0 1 ;depth 4 ;bm h3h4 ;node_count 249 ;eval 20 ;time 1.2604899999999999 ;nps 197542.22
+K7/p7/k7/8/8/8/8/8 w - - 0 1 ;depth 2 ;bm a8b8 ;node_count 3 ;eval 135 ;time 0.032691000000000005 ;nps 91768.375
+K7/p7/k7/8/8/8/8/8 w - - 0 1 ;depth 3 ;bm a8b8 ;node_count 15 ;eval 0 ;time 0.096041 ;nps 156183.3
+K7/p7/k7/8/8/8/8/8 w - - 0 1 ;depth 4 ;bm a8b8 ;node_count 95 ;eval 185 ;time 0.460254 ;nps 206407.77
+7K/7p/7k/8/8/8/8/8 w - - 0 1 ;depth 2 ;bm h8g8 ;node_count 3 ;eval 135 ;time 0.03274 ;nps 91631.03
+7K/7p/7k/8/8/8/8/8 w - - 0 1 ;depth 3 ;bm h8g8 ;node_count 15 ;eval 0 ;time 0.09005099999999999 ;nps 166572.28
+7K/7p/7k/8/8/8/8/8 w - - 0 1 ;depth 4 ;bm h8g8 ;node_count 95 ;eval 185 ;time 0.467304 ;nps 203293.78
+8/2k1p3/3pP3/3P2K1/8/8/8/8 w - - 0 1 ;depth 2 ;bm g5h6 ;node_count 35 ;eval -55 ;time 0.23083199999999998 ;nps 151625.42
+8/2k1p3/3pP3/3P2K1/8/8/8/8 w - - 0 1 ;depth 3 ;bm g5f5 ;node_count 245 ;eval 145 ;time 1.23789 ;nps 197917.42
+8/2k1p3/3pP3/3P2K1/8/8/8/8 w - - 0 1 ;depth 4 ;bm g5h6 ;node_count 1336 ;eval -15 ;time 7.4594309999999995 ;nps 179102.13
+8/8/8/8/8/K7/P7/k7 b - - 0 1 ;depth 2 ;bm a1b1 ;node_count 3 ;eval -115 ;time 0.03184 ;nps 94221.11
+8/8/8/8/8/K7/P7/k7 b - - 0 1 ;depth 3 ;bm a1b1 ;node_count 15 ;eval 145 ;time 0.093541 ;nps 160357.48
+8/8/8/8/8/K7/P7/k7 b - - 0 1 ;depth 4 ;bm a1b1 ;node_count 95 ;eval 0 ;time 0.439023 ;nps 216389.58
+8/8/8/8/8/7K/7P/7k b - - 0 1 ;depth 2 ;bm h1g1 ;node_count 3 ;eval -115 ;time 0.03139 ;nps 95571.836
+8/8/8/8/8/7K/7P/7k b - - 0 1 ;depth 3 ;bm h1g1 ;node_count 15 ;eval 145 ;time 0.093051 ;nps 161201.92
+8/8/8/8/8/7K/7P/7k b - - 0 1 ;depth 4 ;bm h1g1 ;node_count 95 ;eval 0 ;time 0.422264 ;nps 224977.73
+K7/p7/k7/8/8/8/8/8 b - - 0 1 ;depth 2 ;bm a6b6 ;node_count 7 ;eval 135 ;time 0.06511099999999999 ;nps 107508.72
+K7/p7/k7/8/8/8/8/8 b - - 0 1 ;depth 3 ;bm a6b5 ;node_count 50 ;eval 0 ;time 0.266722 ;nps 187461.11
+K7/p7/k7/8/8/8/8/8 b - - 0 1 ;depth 4 ;bm a6b6 ;node_count 249 ;eval 185 ;time 1.169069 ;nps 212990
+7K/7p/7k/8/8/8/8/8 b - - 0 1 ;depth 2 ;bm h6g6 ;node_count 7 ;eval 135 ;time 0.06525 ;nps 107279.695
+7K/7p/7k/8/8/8/8/8 b - - 0 1 ;depth 3 ;bm h6h5 ;node_count 50 ;eval 0 ;time 0.265642 ;nps 188223.25
+7K/7p/7k/8/8/8/8/8 b - - 0 1 ;depth 4 ;bm h6g6 ;node_count 249 ;eval 185 ;time 1.18628 ;nps 209899.86
+8/2k1p3/3pP3/3P2K1/8/8/8/8 b - - 0 1 ;depth 2 ;bm c7b6 ;node_count 35 ;eval -55 ;time 0.187221 ;nps 186944.84
+8/2k1p3/3pP3/3P2K1/8/8/8/8 b - - 0 1 ;depth 3 ;bm c7b8 ;node_count 217 ;eval 155 ;time 1.203599 ;nps 180292.61
+8/2k1p3/3pP3/3P2K1/8/8/8/8 b - - 0 1 ;depth 4 ;bm c7b6 ;node_count 1308 ;eval -15 ;time 6.492833 ;nps 201452.89
+8/8/8/8/8/4k3/4P3/4K3 w - - 0 1 ;depth 2 ;bm e1f1 ;node_count 8 ;eval -10 ;time 0.059961 ;nps 133420.06
+8/8/8/8/8/4k3/4P3/4K3 w - - 0 1 ;depth 3 ;bm e1d1 ;node_count 52 ;eval 100 ;time 0.25276200000000004 ;nps 205727.13
+8/8/8/8/8/4k3/4P3/4K3 w - - 0 1 ;depth 4 ;bm e1f1 ;node_count 334 ;eval 70 ;time 1.5525529999999998 ;nps 215129.53
+4k3/4p3/4K3/8/8/8/8/8 b - - 0 1 ;depth 2 ;bm e8d8 ;node_count 8 ;eval 60 ;time 0.057200999999999995 ;nps 139857.69
+4k3/4p3/4K3/8/8/8/8/8 b - - 0 1 ;depth 3 ;bm e8f8 ;node_count 52 ;eval -10 ;time 0.27285200000000004 ;nps 190579.52
+4k3/4p3/4K3/8/8/8/8/8 b - - 0 1 ;depth 4 ;bm e8d8 ;node_count 334 ;eval 130 ;time 1.4299009999999999 ;nps 233582.61
+8/8/7k/7p/7P/7K/8/8 w - - 0 1 ;depth 2 ;bm h3h2 ;node_count 9 ;eval 20 ;time 0.07914 ;nps 113722.516
+8/8/7k/7p/7P/7K/8/8 w - - 0 1 ;depth 3 ;bm h3g3 ;node_count 66 ;eval 60 ;time 0.325102 ;nps 203013.2
+8/8/7k/7p/7P/7K/8/8 w - - 0 1 ;depth 4 ;bm h3h2 ;node_count 426 ;eval 80 ;time 2.090377 ;nps 203790.98
+8/8/k7/p7/P7/K7/8/8 w - - 0 1 ;depth 2 ;bm a3b2 ;node_count 9 ;eval 20 ;time 0.079221 ;nps 113606.24
+8/8/k7/p7/P7/K7/8/8 w - - 0 1 ;depth 3 ;bm a3b3 ;node_count 66 ;eval 60 ;time 0.325703 ;nps 202638.6
+8/8/k7/p7/P7/K7/8/8 w - - 0 1 ;depth 4 ;bm a3b2 ;node_count 426 ;eval 80 ;time 2.091367 ;nps 203694.52
+8/8/3k4/3p4/3P4/3K4/8/8 w - - 0 1 ;depth 2 ;bm d3e2 ;node_count 25 ;eval 30 ;time 0.155441 ;nps 160832.73
+8/8/3k4/3p4/3P4/3K4/8/8 w - - 0 1 ;depth 3 ;bm d3e3 ;node_count 205 ;eval 30 ;time 0.905587 ;nps 226372.5
+8/8/3k4/3p4/3P4/3K4/8/8 w - - 0 1 ;depth 4 ;bm d3c3 ;node_count 1499 ;eval 60 ;time 6.9913680000000005 ;nps 214407.25
+8/3k4/3p4/8/3P4/3K4/8/8 w - - 0 1 ;depth 2 ;bm d3e2 ;node_count 61 ;eval 10 ;time 0.31359299999999996 ;nps 194519.64
+8/3k4/3p4/8/3P4/3K4/8/8 w - - 0 1 ;depth 3 ;bm d3e4 ;node_count 544 ;eval 160 ;time 2.250998 ;nps 241670.58
+8/3k4/3p4/8/3P4/3K4/8/8 w - - 0 1 ;depth 4 ;bm d3e2 ;node_count 3757 ;eval 140 ;time 17.719585 ;nps 212025.28
+8/8/3k4/3p4/8/3P4/3K4/8 w - - 0 1 ;depth 2 ;bm d2e1 ;node_count 61 ;eval 90 ;time 0.30745300000000003 ;nps 198404.31
+8/8/3k4/3p4/8/3P4/3K4/8 w - - 0 1 ;depth 3 ;bm d2e3 ;node_count 472 ;eval 110 ;time 2.047717 ;nps 230500.6
+8/8/3k4/3p4/8/3P4/3K4/8 w - - 0 1 ;depth 4 ;bm d2e1 ;node_count 3685 ;eval 190 ;time 16.839198 ;nps 218834.66
+k7/8/3p4/8/3P4/8/8/7K w - - 0 1 ;depth 2 ;bm d4d5 ;node_count 15 ;eval -5 ;time 0.111371 ;nps 134684.97
+k7/8/3p4/8/3P4/8/8/7K w - - 0 1 ;depth 3 ;bm h1g2 ;node_count 105 ;eval 70 ;time 0.514224 ;nps 204191.17
+k7/8/3p4/8/3P4/8/8/7K w - - 0 1 ;depth 4 ;bm h1h2 ;node_count 639 ;eval 50 ;time 3.1823960000000002 ;nps 200792.11
+8/8/7k/7p/7P/7K/8/8 b - - 0 1 ;depth 2 ;bm h6g6 ;node_count 9 ;eval 20 ;time 0.07563099999999999 ;nps 118998.82
+8/8/7k/7p/7P/7K/8/8 b - - 0 1 ;depth 3 ;bm h6h7 ;node_count 66 ;eval 40 ;time 0.35791300000000004 ;nps 184402.36
+8/8/7k/7p/7P/7K/8/8 b - - 0 1 ;depth 4 ;bm h6g6 ;node_count 426 ;eval 80 ;time 1.925506 ;nps 221240.55
+8/8/k7/p7/P7/K7/8/8 b - - 0 1 ;depth 2 ;bm a6b6 ;node_count 9 ;eval 20 ;time 0.07532 ;nps 119490.17
+8/8/k7/p7/P7/K7/8/8 b - - 0 1 ;depth 3 ;bm a6b7 ;node_count 66 ;eval 40 ;time 0.349322 ;nps 188937.42
+8/8/k7/p7/P7/K7/8/8 b - - 0 1 ;depth 4 ;bm a6b6 ;node_count 426 ;eval 80 ;time 1.921136 ;nps 221743.8
+8/8/3k4/3p4/3P4/3K4/8/8 b - - 0 1 ;depth 2 ;bm d6e6 ;node_count 25 ;eval 30 ;time 0.14508100000000002 ;nps 172317.53
+8/8/3k4/3p4/3P4/3K4/8/8 b - - 0 1 ;depth 3 ;bm d6e7 ;node_count 205 ;eval 60 ;time 0.989898 ;nps 207092.05
+8/8/3k4/3p4/3P4/3K4/8/8 b - - 0 1 ;depth 4 ;bm d6e7 ;node_count 1499 ;eval 60 ;time 6.389792 ;nps 234592.92
+8/3k4/3p4/8/3P4/3K4/8/8 b - - 0 1 ;depth 2 ;bm d7e6 ;node_count 61 ;eval 10 ;time 0.281032 ;nps 217057.13
+8/3k4/3p4/8/3P4/3K4/8/8 b - - 0 1 ;depth 3 ;bm d7e8 ;node_count 472 ;eval 90 ;time 2.2303879999999996 ;nps 211622.38
+8/3k4/3p4/8/3P4/3K4/8/8 b - - 0 1 ;depth 4 ;bm d7e6 ;node_count 3685 ;eval 140 ;time 15.295045 ;nps 240927.7
+8/8/3k4/3p4/8/3P4/3K4/8 b - - 0 1 ;depth 2 ;bm d6e5 ;node_count 61 ;eval 90 ;time 0.279042 ;nps 218605.08
+8/8/3k4/3p4/8/3P4/3K4/8 b - - 0 1 ;depth 3 ;bm d6e7 ;node_count 544 ;eval 40 ;time 2.461969 ;nps 220961.36
+8/8/3k4/3p4/8/3P4/3K4/8 b - - 0 1 ;depth 4 ;bm d6e5 ;node_count 3757 ;eval 190 ;time 16.231993 ;nps 231456.48
+k7/8/3p4/8/3P4/8/8/7K b - - 0 1 ;depth 2 ;bm a8b8 ;node_count 15 ;eval -5 ;time 0.104601 ;nps 143402.08
+k7/8/3p4/8/3P4/8/8/7K b - - 0 1 ;depth 3 ;bm a8b8 ;node_count 104 ;eval 40 ;time 0.546184 ;nps 190412.02
+k7/8/3p4/8/3P4/8/8/7K b - - 0 1 ;depth 4 ;bm a8b7 ;node_count 641 ;eval 50 ;time 2.922734 ;nps 219315.2
+7k/3p4/8/8/3P4/8/8/K7 w - - 0 1 ;depth 2 ;bm a1b2 ;node_count 19 ;eval -20 ;time 0.122051 ;nps 155672.63
+7k/3p4/8/8/3P4/8/8/K7 w - - 0 1 ;depth 3 ;bm a1b2 ;node_count 136 ;eval 90 ;time 0.626945 ;nps 216924.92
+7k/3p4/8/8/3P4/8/8/K7 w - - 0 1 ;depth 4 ;bm a1b2 ;node_count 856 ;eval 30 ;time 4.177944 ;nps 204885.47
+7k/8/8/3p4/8/8/3P4/K7 w - - 0 1 ;depth 2 ;bm a1b2 ;node_count 19 ;eval 40 ;time 0.137671 ;nps 138010.19
+7k/8/8/3p4/8/8/3P4/K7 w - - 0 1 ;depth 3 ;bm a1b2 ;node_count 135 ;eval 10 ;time 0.645555 ;nps 209122.39
+7k/8/8/3p4/8/8/3P4/K7 w - - 0 1 ;depth 4 ;bm a1b2 ;node_count 851 ;eval 110 ;time 4.169394 ;nps 204106.4
+k7/8/8/7p/6P1/8/8/K7 w - - 0 1 ;depth 2 ;bm a1b2 ;node_count 22 ;eval 85 ;time 0.142211 ;nps 154699.7
+k7/8/8/7p/6P1/8/8/K7 w - - 0 1 ;depth 3 ;bm a1b2 ;node_count 161 ;eval 105 ;time 0.7330960000000001 ;nps 219616.53
+k7/8/8/7p/6P1/8/8/K7 w - - 0 1 ;depth 4 ;bm a1b2 ;node_count 1038 ;eval 125 ;time 4.922529999999999 ;nps 210867.17
+k7/8/7p/8/8/6P1/8/K7 w - - 0 1 ;depth 2 ;bm g3g4 ;node_count 16 ;eval 25 ;time 0.11310100000000001 ;nps 141466.48
+k7/8/7p/8/8/6P1/8/K7 w - - 0 1 ;depth 3 ;bm g3g4 ;node_count 117 ;eval 105 ;time 0.5538649999999999 ;nps 211242.81
+k7/8/7p/8/8/6P1/8/K7 w - - 0 1 ;depth 4 ;bm g3g4 ;node_count 754 ;eval 120 ;time 3.63265 ;nps 207561.97
+k7/8/8/6p1/7P/8/8/K7 w - - 0 1 ;depth 2 ;bm a1b2 ;node_count 22 ;eval 85 ;time 0.141101 ;nps 155916.69
+k7/8/8/6p1/7P/8/8/K7 w - - 0 1 ;depth 3 ;bm a1b2 ;node_count 161 ;eval 105 ;time 0.734626 ;nps 219159.14
+k7/8/8/6p1/7P/8/8/K7 w - - 0 1 ;depth 4 ;bm a1b2 ;node_count 1038 ;eval 125 ;time 4.940981 ;nps 210079.73
+k7/8/6p1/8/8/7P/8/K7 w - - 0 1 ;depth 2 ;bm h3h4 ;node_count 16 ;eval 15 ;time 0.113601 ;nps 140843.83
+k7/8/6p1/8/8/7P/8/K7 w - - 0 1 ;depth 3 ;bm h3h4 ;node_count 117 ;eval 105 ;time 0.557884 ;nps 209721.02
+k7/8/6p1/8/8/7P/8/K7 w - - 0 1 ;depth 4 ;bm h3h4 ;node_count 754 ;eval 120 ;time 3.645849 ;nps 206810.55
+k7/8/8/3p4/4p3/8/8/7K w - - 0 1 ;depth 2 ;bm h1h2 ;node_count 15 ;eval 245 ;time 0.10136099999999999 ;nps 147985.9
+k7/8/8/3p4/4p3/8/8/7K w - - 0 1 ;depth 3 ;bm h1g2 ;node_count 99 ;eval -180 ;time 0.456924 ;nps 216666.23
+k7/8/8/3p4/4p3/8/8/7K w - - 0 1 ;depth 4 ;bm h1h2 ;node_count 672 ;eval 315 ;time 3.305787 ;nps 203279.89
+k7/8/3p4/8/8/4P3/8/7K w - - 0 1 ;depth 2 ;bm h1h2 ;node_count 16 ;eval 0 ;time 0.11429099999999999 ;nps 139993.53
+k7/8/3p4/8/8/4P3/8/7K w - - 0 1 ;depth 3 ;bm e3e4 ;node_count 117 ;eval 125 ;time 0.551994 ;nps 211958.83
+k7/8/3p4/8/8/4P3/8/7K w - - 0 1 ;depth 4 ;bm e3e4 ;node_count 754 ;eval 140 ;time 3.64104 ;nps 207083.69
+7k/3p4/8/8/3P4/8/8/K7 b - - 0 1 ;depth 2 ;bm d7d5 ;node_count 19 ;eval -20 ;time 0.128381 ;nps 147996.98
+7k/3p4/8/8/3P4/8/8/K7 b - - 0 1 ;depth 3 ;bm h8g8 ;node_count 136 ;eval 60 ;time 0.7039359999999999 ;nps 193199.38
+7k/3p4/8/8/3P4/8/8/K7 b - - 0 1 ;depth 4 ;bm h8g7 ;node_count 856 ;eval 30 ;time 3.857681 ;nps 221894.97
+7k/8/8/3p4/8/8/3P4/K7 b - - 0 1 ;depth 2 ;bm h8g8 ;node_count 19 ;eval 40 ;time 0.11446100000000001 ;nps 165995.4
+7k/8/8/3p4/8/8/3P4/K7 b - - 0 1 ;depth 3 ;bm h8g8 ;node_count 136 ;eval 0 ;time 0.688156 ;nps 197629.61
+7k/8/8/3p4/8/8/3P4/K7 b - - 0 1 ;depth 4 ;bm h8g7 ;node_count 848 ;eval 110 ;time 3.8010610000000002 ;nps 223095.61
+k7/8/8/7p/6P1/8/8/K7 b - - 0 1 ;depth 2 ;bm h5g4 ;node_count 22 ;eval 85 ;time 0.132731 ;nps 165748.77
+k7/8/8/7p/6P1/8/8/K7 b - - 0 1 ;depth 3 ;bm a8b8 ;node_count 161 ;eval 105 ;time 0.793347 ;nps 202937.69
+k7/8/8/7p/6P1/8/8/K7 b - - 0 1 ;depth 4 ;bm a8b8 ;node_count 1038 ;eval 125 ;time 4.522207 ;nps 229533.94
+k7/8/7p/8/8/6P1/8/K7 b - - 0 1 ;depth 2 ;bm a8b8 ;node_count 16 ;eval 25 ;time 0.1077 ;nps 148560.81
+k7/8/7p/8/8/6P1/8/K7 b - - 0 1 ;depth 3 ;bm a8b8 ;node_count 117 ;eval 10 ;time 0.5868450000000001 ;nps 199371.22
+k7/8/7p/8/8/6P1/8/K7 b - - 0 1 ;depth 4 ;bm h6h5 ;node_count 754 ;eval 85 ;time 3.388828 ;nps 222495.8
+k7/8/8/6p1/7P/8/8/K7 b - - 0 1 ;depth 2 ;bm g5h4 ;node_count 22 ;eval 85 ;time 0.132021 ;nps 166640.16
+k7/8/8/6p1/7P/8/8/K7 b - - 0 1 ;depth 3 ;bm a8b8 ;node_count 161 ;eval 105 ;time 0.7885359999999999 ;nps 204175.84
+k7/8/8/6p1/7P/8/8/K7 b - - 0 1 ;depth 4 ;bm a8b8 ;node_count 1038 ;eval 125 ;time 4.520627 ;nps 229614.17
+k7/8/6p1/8/8/7P/8/K7 b - - 0 1 ;depth 2 ;bm a8b8 ;node_count 16 ;eval 15 ;time 0.106831 ;nps 149769.27
+k7/8/6p1/8/8/7P/8/K7 b - - 0 1 ;depth 3 ;bm a8b8 ;node_count 117 ;eval 30 ;time 0.589345 ;nps 198525.48
+k7/8/6p1/8/8/7P/8/K7 b - - 0 1 ;depth 4 ;bm g6g5 ;node_count 754 ;eval 85 ;time 3.345447 ;nps 225380.94
+k7/8/8/3p4/4p3/8/8/7K b - - 0 1 ;depth 2 ;bm a8b8 ;node_count 15 ;eval 245 ;time 0.112581 ;nps 133237.4
+k7/8/8/3p4/4p3/8/8/7K b - - 0 1 ;depth 3 ;bm a8b8 ;node_count 117 ;eval -225 ;time 0.608065 ;nps 192413.64
+k7/8/8/3p4/4p3/8/8/7K b - - 0 1 ;depth 4 ;bm a8b7 ;node_count 686 ;eval 315 ;time 3.0692850000000003 ;nps 223504.83
+k7/8/3p4/8/8/4P3/8/7K b - - 0 1 ;depth 2 ;bm a8b8 ;node_count 16 ;eval 0 ;time 0.107391 ;nps 148988.28
+k7/8/3p4/8/8/4P3/8/7K b - - 0 1 ;depth 3 ;bm a8b8 ;node_count 117 ;eval 20 ;time 0.588225 ;nps 198903.48
+k7/8/3p4/8/8/4P3/8/7K b - - 0 1 ;depth 4 ;bm d6d5 ;node_count 754 ;eval 105 ;time 3.3569080000000002 ;nps 224611.45
+7k/8/8/p7/1P6/8/8/7K w - - 0 1 ;depth 2 ;bm h1h2 ;node_count 22 ;eval 85 ;time 0.141581 ;nps 155388.08
+7k/8/8/p7/1P6/8/8/7K w - - 0 1 ;depth 3 ;bm h1h2 ;node_count 161 ;eval 105 ;time 0.731606 ;nps 220063.81
+7k/8/8/p7/1P6/8/8/7K w - - 0 1 ;depth 4 ;bm h1h2 ;node_count 1038 ;eval 125 ;time 4.953191 ;nps 209561.88
+7k/8/p7/8/8/1P6/8/7K w - - 0 1 ;depth 2 ;bm b3b4 ;node_count 16 ;eval 25 ;time 0.114731 ;nps 139456.64
+7k/8/p7/8/8/1P6/8/7K w - - 0 1 ;depth 3 ;bm b3b4 ;node_count 117 ;eval 105 ;time 0.547275 ;nps 213786.48
+7k/8/p7/8/8/1P6/8/7K w - - 0 1 ;depth 4 ;bm b3b4 ;node_count 754 ;eval 120 ;time 3.6643399999999997 ;nps 205766.94
+7k/8/8/1p6/P7/8/8/7K w - - 0 1 ;depth 2 ;bm h1h2 ;node_count 22 ;eval 85 ;time 0.141191 ;nps 155817.3
+7k/8/8/1p6/P7/8/8/7K w - - 0 1 ;depth 3 ;bm h1h2 ;node_count 161 ;eval 105 ;time 0.741166 ;nps 217225.3
+7k/8/8/1p6/P7/8/8/7K w - - 0 1 ;depth 4 ;bm h1h2 ;node_count 1038 ;eval 125 ;time 4.95256 ;nps 209588.58
+7k/8/1p6/8/8/P7/8/7K w - - 0 1 ;depth 2 ;bm a3a4 ;node_count 16 ;eval 15 ;time 0.114361 ;nps 139907.83
+7k/8/1p6/8/8/P7/8/7K w - - 0 1 ;depth 3 ;bm a3a4 ;node_count 117 ;eval 105 ;time 0.552774 ;nps 211659.73
+7k/8/1p6/8/8/P7/8/7K w - - 0 1 ;depth 4 ;bm a3a4 ;node_count 754 ;eval 120 ;time 3.65445 ;nps 206323.8
+k7/7p/8/8/8/8/6P1/K7 w - - 0 1 ;depth 2 ;bm g2g3 ;node_count 25 ;eval 30 ;time 0.153082 ;nps 163311.17
+k7/7p/8/8/8/8/6P1/K7 w - - 0 1 ;depth 3 ;bm g2g4 ;node_count 186 ;eval 105 ;time 0.848437 ;nps 219226.66
+k7/7p/8/8/8/8/6P1/K7 w - - 0 1 ;depth 4 ;bm g2g3 ;node_count 1221 ;eval 105 ;time 5.842957999999999 ;nps 208969.5
+k7/6p1/8/8/8/8/7P/K7 w - - 0 1 ;depth 2 ;bm h2h4 ;node_count 25 ;eval 30 ;time 0.152842 ;nps 163567.61
+k7/6p1/8/8/8/8/7P/K7 w - - 0 1 ;depth 3 ;bm h2h4 ;node_count 186 ;eval 105 ;time 0.8392270000000001 ;nps 221632.53
+k7/6p1/8/8/8/8/7P/K7 w - - 0 1 ;depth 4 ;bm h2h3 ;node_count 1221 ;eval 105 ;time 5.841598 ;nps 209018.16
+3k4/3pp3/8/8/8/8/3PP3/3K4 w - - 0 1 ;depth 2 ;bm d1e1 ;node_count 49 ;eval 40 ;time 0.268012 ;nps 182827.64
+3k4/3pp3/8/8/8/8/3PP3/3K4 w - - 0 1 ;depth 3 ;bm e2e4 ;node_count 427 ;eval 125 ;time 1.881796 ;nps 226910.89
+3k4/3pp3/8/8/8/8/3PP3/3K4 w - - 0 1 ;depth 4 ;bm d1e1 ;node_count 3329 ;eval 125 ;time 16.003301 ;nps 208019.58
+7k/8/8/p7/1P6/8/8/7K b - - 0 1 ;depth 2 ;bm a5b4 ;node_count 22 ;eval 85 ;time 0.133551 ;nps 164731.08
+7k/8/8/p7/1P6/8/8/7K b - - 0 1 ;depth 3 ;bm h8g8 ;node_count 161 ;eval 105 ;time 0.8002060000000001 ;nps 201198.19
+7k/8/8/p7/1P6/8/8/7K b - - 0 1 ;depth 4 ;bm h8g8 ;node_count 1038 ;eval 125 ;time 4.542587 ;nps 228504.16
+7k/8/p7/8/8/1P6/8/7K b - - 0 1 ;depth 2 ;bm h8g8 ;node_count 16 ;eval 25 ;time 0.106451 ;nps 150303.89
+7k/8/p7/8/8/1P6/8/7K b - - 0 1 ;depth 3 ;bm h8g8 ;node_count 117 ;eval 10 ;time 0.590445 ;nps 198155.63
+7k/8/p7/8/8/1P6/8/7K b - - 0 1 ;depth 4 ;bm a6a5 ;node_count 754 ;eval 85 ;time 3.3593170000000003 ;nps 224450.39
+7k/8/8/1p6/P7/8/8/7K b - - 0 1 ;depth 2 ;bm b5a4 ;node_count 22 ;eval 85 ;time 0.132121 ;nps 166514.03
+7k/8/8/1p6/P7/8/8/7K b - - 0 1 ;depth 3 ;bm h8g8 ;node_count 161 ;eval 105 ;time 0.801767 ;nps 200806.47
+7k/8/8/1p6/P7/8/8/7K b - - 0 1 ;depth 4 ;bm h8g8 ;node_count 1038 ;eval 125 ;time 4.547668000000001 ;nps 228248.86
+7k/8/1p6/8/8/P7/8/7K b - - 0 1 ;depth 2 ;bm h8g8 ;node_count 16 ;eval 15 ;time 0.10733100000000001 ;nps 149071.56
+7k/8/1p6/8/8/P7/8/7K b - - 0 1 ;depth 3 ;bm h8g8 ;node_count 117 ;eval 30 ;time 0.5942350000000001 ;nps 196891.8
+7k/8/1p6/8/8/P7/8/7K b - - 0 1 ;depth 4 ;bm b6b5 ;node_count 754 ;eval 85 ;time 3.371297 ;nps 223652.8
+k7/7p/8/8/8/8/6P1/K7 b - - 0 1 ;depth 2 ;bm a8b8 ;node_count 25 ;eval 30 ;time 0.141931 ;nps 176141.92
+k7/7p/8/8/8/8/6P1/K7 b - - 0 1 ;depth 3 ;bm h7h6 ;node_count 186 ;eval 30 ;time 0.910698 ;nps 204238.95
+k7/7p/8/8/8/8/6P1/K7 b - - 0 1 ;depth 4 ;bm h7h5 ;node_count 1221 ;eval 85 ;time 5.325413999999999 ;nps 229277.95
+k7/6p1/8/8/8/8/7P/K7 b - - 0 1 ;depth 2 ;bm a8b8 ;node_count 25 ;eval 30 ;time 0.14202099999999998 ;nps 176030.31
+k7/6p1/8/8/8/8/7P/K7 b - - 0 1 ;depth 3 ;bm g7g6 ;node_count 186 ;eval 25 ;time 0.9151870000000001 ;nps 203237.16
+k7/6p1/8/8/8/8/7P/K7 b - - 0 1 ;depth 4 ;bm g7g5 ;node_count 1221 ;eval 85 ;time 5.335623 ;nps 228839.25
+3k4/3pp3/8/8/8/8/3PP3/3K4 b - - 0 1 ;depth 2 ;bm e7e5 ;node_count 49 ;eval 40 ;time 0.244942 ;nps 200047.36
+3k4/3pp3/8/8/8/8/3PP3/3K4 b - - 0 1 ;depth 3 ;bm d8e8 ;node_count 427 ;eval 40 ;time 2.049567 ;nps 208336.69
+3k4/3pp3/8/8/8/8/3PP3/3K4 b - - 0 1 ;depth 4 ;bm e7e5 ;node_count 3329 ;eval 125 ;time 14.510199 ;nps 229424.83
+8/Pk6/8/8/8/8/6Kp/8 w - - 0 1 ;depth 2 ;bm g2g3 ;node_count 97 ;eval 770 ;time 0.471294 ;nps 205816.33
+8/Pk6/8/8/8/8/6Kp/8 w - - 0 1 ;depth 3 ;bm g2h2 ;node_count 984 ;eval 920 ;time 3.9340729999999997 ;nps 250122.45
+8/Pk6/8/8/8/8/6Kp/8 w - - 0 1 ;depth 4 ;bm g2f3 ;node_count 9032 ;eval 940 ;time 40.015747 ;nps 225711.14
+n1n5/1Pk5/8/8/8/8/5Kp1/5N1N w - - 0 1 ;depth 2 ;bm f2g1 ;node_count 421 ;eval 1060 ;time 1.850875 ;nps 227459.98
+n1n5/1Pk5/8/8/8/8/5Kp1/5N1N w - - 0 1 ;depth 3 ;bm b7a8q ;node_count 7842 ;eval 1330 ;time 29.39763 ;nps 266756.2
+n1n5/1Pk5/8/8/8/8/5Kp1/5N1N w - - 0 1 ;depth 4 ;bm f2e2 ;node_count 132450 ;eval 1330 ;time 558.103329 ;nps 237321.64
+8/PPPk4/8/8/8/8/4Kppp/8 w - - 0 1 ;depth 2 ;bm e2d1 ;node_count 270 ;eval 770 ;time 1.2738109999999998 ;nps 211962.38
+8/PPPk4/8/8/8/8/4Kppp/8 w - - 0 1 ;depth 3 ;bm c7c8q ;node_count 4969 ;eval 1500 ;time 19.208747000000002 ;nps 258684.23
+8/PPPk4/8/8/8/8/4Kppp/8 w - - 0 1 ;depth 4 ;bm e2f3 ;node_count 84324 ;eval 1520 ;time 374.95296299999995 ;nps 224892.2
+n1n5/PPPk4/8/8/8/8/4Kppp/5N1N w - - 0 1 ;depth 2 ;bm e2f3 ;node_count 496 ;eval 1050 ;time 2.2032279999999997 ;nps 225124.23
+n1n5/PPPk4/8/8/8/8/4Kppp/5N1N w - - 0 1 ;depth 3 ;bm b7a8q ;node_count 9979 ;eval 1705 ;time 39.461082000000005 ;nps 252882.06
+n1n5/PPPk4/8/8/8/8/4Kppp/5N1N w - - 0 1 ;depth 4 ;bm f1d2 ;node_count 192817 ;eval 1750 ;time 847.21756 ;nps 227588.53
+8/Pk6/8/8/8/8/6Kp/8 b - - 0 1 ;depth 2 ;bm h2h1q ;node_count 97 ;eval 770 ;time 0.434734 ;nps 223124.95
+8/Pk6/8/8/8/8/6Kp/8 b - - 0 1 ;depth 3 ;bm b7c6 ;node_count 984 ;eval 780 ;time 4.362625 ;nps 225552.28
+8/Pk6/8/8/8/8/6Kp/8 b - - 0 1 ;depth 4 ;bm b7a7 ;node_count 9032 ;eval 930 ;time 36.139735 ;nps 249918.83
+n1n5/1Pk5/8/8/8/8/5Kp1/5N1N b - - 0 1 ;depth 2 ;bm g2f1q ;node_count 421 ;eval 1040 ;time 1.653553 ;nps 254603.27
+n1n5/1Pk5/8/8/8/8/5Kp1/5N1N b - - 0 1 ;depth 3 ;bm c7b8 ;node_count 7842 ;eval 1060 ;time 32.901498000000004 ;nps 238347.81
+n1n5/1Pk5/8/8/8/8/5Kp1/5N1N b - - 0 1 ;depth 4 ;bm g2h1q ;node_count 132450 ;eval 1330 ;time 500.33543700000007 ;nps 264722.4
+8/PPPk4/8/8/8/8/4Kppp/8 b - - 0 1 ;depth 2 ;bm g2g1q ;node_count 270 ;eval 740 ;time 1.124939 ;nps 240013.02
+8/PPPk4/8/8/8/8/4Kppp/8 b - - 0 1 ;depth 3 ;bm d7c6 ;node_count 4969 ;eval 750 ;time 21.584736 ;nps 230208.98
+8/PPPk4/8/8/8/8/4Kppp/8 b - - 0 1 ;depth 4 ;bm g2g1q ;node_count 84324 ;eval 1520 ;time 328.747995 ;nps 256500.42
+n1n5/PPPk4/8/8/8/8/4Kppp/5N1N b - - 0 1 ;depth 2 ;bm g2f1q ;node_count 496 ;eval 1050 ;time 1.9936569999999998 ;nps 248789.03
+n1n5/PPPk4/8/8/8/8/4Kppp/5N1N b - - 0 1 ;depth 3 ;bm d7e6 ;node_count 9979 ;eval 1070 ;time 43.653957 ;nps 228593.25
+n1n5/PPPk4/8/8/8/8/4Kppp/5N1N b - - 0 1 ;depth 4 ;bm g2h1q ;node_count 192817 ;eval 1705 ;time 781.525974 ;nps 246718.61
