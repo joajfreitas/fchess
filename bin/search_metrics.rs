@@ -24,9 +24,10 @@ fn main() -> Result<()> {
                 .ok_or(anyhow!("Failed to find best move"))?;
 
             println!(
-                "{} ;depth {} ;node_count {} ;eval {} ;time {} ;nps {}",
+                "{} ;depth {} ;bm {} ;node_count {} ;eval {} ;time {} ;nps {}",
                 epd.board.to_fen()?,
                 depth,
+                result.best_move.unwrap().to_algebraic(),
                 result.node_count,
                 result.eval,
                 result.time.as_secs_f64() * 1000.0,
