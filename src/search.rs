@@ -80,17 +80,17 @@ pub struct Search {
 #[derive(Debug, Clone, Hash, Eq, PartialEq)]
 struct Node {
     board: Board,
-    mov: Move,
+    moves: Vec<Move>,
     depth: u32,
     parent: Option<Box<Node>>,
     evaluation: Option<i32>,
 }
 
 impl Node {
-    fn new(board: Board, mov: Move, depth: u32, parent: Option<Node>) -> Node {
+    fn new(board: Board, moves: &[Move], depth: u32, parent: Option<Node>) -> Node {
         Node {
             board,
-            mov,
+            moves: moves.to_vec(),
             depth,
             parent: parent.map(Box::new),
             evaluation: None,
@@ -131,9 +131,11 @@ impl Search {
         {
             self.search_result.node_count += 1;
             let board_result: Board = node.board.apply(&mov).unwrap();
+            let mut moves = node.moves.clone();
+            moves.push(mov.clone());
             let new_node = Node::new(
                 board_result.clone(),
-                mov,
+                &moves,
                 node.depth + 1,
                 Some(node.clone()),
             );
