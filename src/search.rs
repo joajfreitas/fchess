@@ -114,56 +114,6 @@ impl Search {
         self.opening_book = Some(book);
     }
 
-    fn min_max(
-        &mut self,
-        node: &Node,
-        max_depth: u32,
-        side: &Side,
-        max_min: bool,
-    ) -> Option<(Node, i32)> {
-        let mut max: i32 = -10000000;
-        let mut best_node: Option<Node> = None;
-        for mov in self
-            .movegen
-            .generate_moves(&node.board)
-            .iter()
-            .flat_map(|moveset| moveset.into_iter())
-        {
-            self.search_result.node_count += 1;
-            let board_result: Board = node.board.apply(&mov).unwrap();
-            let mut moves = node.moves.clone();
-            moves.push(mov.clone());
-            let new_node = Node::new(
-                board_result.clone(),
-                &moves,
-                node.depth + 1,
-                Some(node.clone()),
-            );
-
-            let (mut new_new_node, board_evaluation) = if node.depth + 1 == max_depth {
-                (
-                    new_node,
-                    self.eval.eval(&board_result, side) * if max_min { 1 } else { -1 },
-                )
-            } else {
-                let m = self.min_max(&new_node, max_depth, side, !max_min);
-                if m.is_none() {
-                    continue;
-                }
-                m.unwrap()
-            };
-
-            new_new_node.evaluation = Some(board_evaluation);
-
-            max = cmp::max(new_new_node.evaluation?, max);
-            if max == new_new_node.evaluation? {
-                best_node = Some(new_new_node);
-            }
-        }
-
-        Some((best_node?, max))
-    }
-
     fn alpha_beta_max(
         &mut self,
         node: &Node,
@@ -191,7 +141,6 @@ impl Search {
             .iter()
             .flat_map(|moveset| moveset.into_iter())
         {
-            //dbg!(&mov);
             let mut moves = node.moves.clone();
             moves.push(mov.clone());
             let node = Node::new(
@@ -247,7 +196,6 @@ impl Search {
             .iter()
             .flat_map(|moveset| moveset.into_iter())
         {
-            //dbg!(&mov);
             let mut moves = node.moves.clone();
             moves.push(mov.clone());
             let node = Node::new(
