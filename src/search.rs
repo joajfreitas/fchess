@@ -62,7 +62,7 @@ impl SearchConfig {
     }
 
     pub fn resolve(&self) -> SearchLimits {
-        SearchLimits::new(self.depth.unwrap_or(3))
+        SearchLimits::new(self.depth.unwrap_or(4))
     }
 }
 
