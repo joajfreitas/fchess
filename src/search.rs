@@ -164,57 +164,137 @@ impl Search {
         Some((best_node?, max))
     }
 
-    fn search(&mut self, board: &Board, search_limits: &SearchLimits) -> Option<SearchResult> {
-        let start = SystemTime::now().duration_since(UNIX_EPOCH).unwrap();
-
-        let mut best: Option<Move> = None;
-        let mut best_evaluation = -1000000000;
+    fn alpha_beta_max(
+        &mut self,
+        node: &Node,
+        max_depth: u32,
+        side: &Side,
+        lower: i32,
+        upper: i32,
+    ) -> Option<(Node, i32)> {
+        self.search_result.node_count += 1;
         let mut best_node: Option<Node> = None;
+        let mut best_value = i32::MIN;
+
+        let mut lower = lower;
+
+        if node.depth == max_depth {
+            return Some((
+                node.clone(),
+                self.eval.eval(&node.board, &node.board.get_turn()),
+            ));
+        }
+
         for mov in self
             .movegen
-            .generate_moves(board)
+            .generate_moves(&node.board)
             .iter()
             .flat_map(|moveset| moveset.into_iter())
         {
-            let node = Node::new(board.apply(&mov).unwrap(), mov.clone(), 1, None);
-            let r = self.min_max(
-                &node,
-                search_limits.depth,
-                &board.get_turn(),
-                node.board.get_turn() == Side::White,
+            //dbg!(&mov);
+            let mut moves = node.moves.clone();
+            moves.push(mov.clone());
+            let node = Node::new(
+                node.board.apply(&mov).unwrap(),
+                &moves,
+                node.depth + 1,
+                Some(node.clone()),
             );
-            if r.is_none() {
+
+            if let Some(result) = self.alpha_beta_min(&node, max_depth, side, lower, upper) {
+                if result.1 > best_value {
+                    best_value = result.1;
+                    best_node = Some(result.0.clone());
+                    if result.1 > lower {
+                        lower = result.1;
+                    }
+                }
+                if result.1 >= upper {
+                    return Some(result);
+                }
+            } else {
                 continue;
             }
+        }
 
-            let (node, evaluation) = r.unwrap();
-            best_evaluation = cmp::max(best_evaluation, evaluation);
-            if best_evaluation == evaluation {
-                best = Some(mov);
-                best_node = Some(node);
+        best_node.map(|node| (node, best_value))
+    }
+
+    fn alpha_beta_min(
+        &mut self,
+        node: &Node,
+        max_depth: u32,
+        side: &Side,
+        lower: i32,
+        upper: i32,
+    ) -> Option<(Node, i32)> {
+        self.search_result.node_count += 1;
+        let mut best_node: Option<Node> = None;
+        let mut best_value = i32::MAX;
+
+        let mut upper = upper;
+
+        if node.depth == max_depth {
+            return Some((
+                node.clone(),
+                -self.eval.eval(&node.board, &node.board.get_turn()),
+            ));
+        }
+
+        for mov in self
+            .movegen
+            .generate_moves(&node.board)
+            .iter()
+            .flat_map(|moveset| moveset.into_iter())
+        {
+            //dbg!(&mov);
+            let mut moves = node.moves.clone();
+            moves.push(mov.clone());
+            let node = Node::new(
+                node.board.apply(&mov).unwrap(),
+                &moves,
+                node.depth + 1,
+                Some(node.clone()),
+            );
+
+            if let Some(result) = self.alpha_beta_max(&node, max_depth, side, lower, upper) {
+                if result.1 < best_value {
+                    best_value = result.1;
+                    best_node = Some(result.0.clone());
+                    if result.1 < upper {
+                        upper = result.1;
+                    }
+                }
+                if result.1 <= lower {
+                    return Some(result);
+                }
+            } else {
+                continue;
             }
         }
 
-        let mut best_node = best_node.unwrap();
-        let mut pv: Vec<Move> = Vec::new();
-        let evaluation = best_node.evaluation;
-        loop {
-            pv.insert(0, best_node.mov);
-            //println!("{} {:?}", best_node.mov.to_algebraic(), best_node.evaluation);
-            if best_node.parent.is_none() {
-                break;
-            }
+        best_node.map(|node| (node, best_value))
+    }
 
-            best_node = *best_node.parent.unwrap();
-        }
+    fn search(&mut self, board: &Board, search_limits: &SearchLimits) -> Option<SearchResult> {
+        let start = SystemTime::now().duration_since(UNIX_EPOCH).unwrap();
+
+        let result = self.alpha_beta_max(
+            &Node::new(board.clone(), &vec![], 0, None),
+            search_limits.depth,
+            &board.get_turn(),
+            i32::MIN,
+            i32::MAX,
+        )?;
+
         let end = SystemTime::now().duration_since(UNIX_EPOCH).unwrap();
 
         self.search_result.time = end - start;
         self.search_result.nps =
             ((self.search_result.node_count as f64) / self.search_result.time.as_secs_f64()) as f32;
-        self.search_result.best_move = best;
-        self.search_result.pv = pv;
-        self.search_result.eval = evaluation.unwrap();
+        self.search_result.best_move = Some(result.0.moves[0].clone());
+        self.search_result.pv = result.0.moves;
+        self.search_result.eval = result.1;
         Some(self.search_result.clone())
     }
 
@@ -251,7 +331,7 @@ mod tests {
 
         assert_that!(
             dbg!(result),
-            some(field!(&SearchResult.node_count, eq(400)))
+            some(field!(&SearchResult.node_count, le(400)))
         );
 
         Ok(())
