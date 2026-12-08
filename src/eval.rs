@@ -17,54 +17,81 @@ pub struct Eval {
 }
 
 impl Eval {
+    #[rustfmt::skip]
     pub fn new() -> Self {
         Self {
             piece_value: [
                 100, 500, 320, 330, 900, 20000, -100, -500, -320, -330, -900, -20000, 0, 0,
             ],
             pawn_table: [
-                0, 0, 0, 0, 0, 0, 0, 0, //
-                50, 50, 50, 50, 50, 50, 50, 50, //
-                10, 10, 20, 30, 30, 20, 10, 10, //
-                5, 5, 10, 25, 25, 10, 5, 5, //
-                0, 0, 0, 20, 20, 0, 0, 0, //
-                5, -5, -10, 0, 0, -10, -5, 5, //
-                5, 10, 10, -20, -20, 10, 10, 5, //
-                0, 0, 0, 0, 0, 0, 0, 0, //
+                 0,  0,   0,   0,   0,   0,  0,  0, //
+                50, 50,  50,  50,  50,  50, 50, 50, //
+                10, 10,  20,  30,  30,  20, 10, 10, //
+                 5,  5,  10,  25,  25,  10,  5,  5, //
+                 0,  0,   0,  20,  20,   0,  0,  0, //
+                 5, -5, -10,   0,   0, -10, -5,  5, //
+                 5, 10,  10, -20, -20,  10, 10,  5, //
+                 0,  0,   0,   0,   0,   0,  0,  0, //
             ],
             knight_table: [
-                -50, -40, -30, -30, -30, -30, -40, -50, -40, -20, 0, 0, 0, 0, -20, -40, -30, 0, 10,
-                15, 15, 10, 0, -30, -30, 5, 15, 20, 20, 15, 5, -30, -30, 0, 15, 20, 20, 15, 0, -30,
-                -30, 5, 10, 15, 15, 10, 5, -30, -40, -20, 0, 5, 5, 0, -20, -40, -50, -40, -30, -30,
-                -30, -30, -40, -50,
+                -50, -40, -30, -30, -30, -30, -40, -50, //
+                -40, -20,   0,   0,   0,   0, -20, -40, //
+                -30,   0,  10,  15,  15,  10,   0, -30, //
+                -30,   5,  15,  20,  20,  15,   5, -30, //
+                -30,   0,  15,  20,  20,  15,   0, -30, //
+                -30,   5,  10,  15,  15,  10,   5, -30, //
+                -40, -20,   0,   5,   5,   0, -20, -40, //
+                -50, -40, -30, -30, -30, -30, -40, -50, //
             ],
             bishop_table: [
-                -20, -10, -10, -10, -10, -10, -10, -20, -10, 0, 0, 0, 0, 0, 0, -10, -10, 0, 5, 10,
-                10, 5, 0, -10, -10, 5, 5, 10, 10, 5, 5, -10, -10, 0, 10, 10, 10, 10, 0, -10, -10,
-                10, 10, 10, 10, 10, 10, -10, -10, 5, 0, 0, 0, 0, 5, -10, -20, -10, -10, -10, -10,
-                -10, -10, -20,
+                -20, -10, -10, -10, -10, -10, -10, -20, //
+                -10,   0,   0,   0,   0,   0,   0, -10, //
+                -10,   0,   5,  10,  10,   5,   0, -10, //
+                -10,   5,   5,  10,  10,   5,   5, -10, //
+                -10,   0,  10,  10,  10,  10,   0, -10, //
+                -10,  10,  10,  10,  10,  10,  10, -10, //
+                -10,   5,   0,   0,   0,   0,   5, -10, //
+                -20, -10, -10, -10, -10, -10, -10, -20, //
             ],
             rook_table: [
-                0, 0, 0, 0, 0, 0, 0, 0, 5, 10, 10, 10, 10, 10, 10, 5, -5, 0, 0, 0, 0, 0, 0, -5, -5,
-                0, 0, 0, 0, 0, 0, -5, -5, 0, 0, 0, 0, 0, 0, -5, -5, 0, 0, 0, 0, 0, 0, -5, -5, 0, 0,
-                0, 0, 0, 0, -5, 0, 0, 0, 5, 5, 0, 0, 0,
+                 0,  0,  0,  0,  0,  0,  0,  0, //
+                 5, 10, 10, 10, 10, 10, 10,  5, //
+                -5,  0,  0,  0,  0,  0,  0, -5, //
+                -5,  0,  0,  0,  0,  0,  0, -5, //
+                -5,  0,  0,  0,  0,  0,  0, -5, //
+                -5,  0,  0,  0,  0,  0,  0, -5, //
+                -5,  0,  0,  0,  0,  0,  0, -5, //
+                 0,  0,  0,  5,  5,  0,  0,  0, //
             ],
             queen_table: [
-                -20, -10, -10, -5, -5, -10, -10, -20, -10, 0, 0, 0, 0, 0, 0, -10, -10, 0, 5, 5, 5,
-                5, 0, -10, -5, 0, 5, 5, 5, 5, 0, -5, 0, 0, 5, 5, 5, 5, 0, -5, -10, 5, 5, 5, 5, 5,
-                0, -10, -10, 0, 5, 0, 0, 0, 0, -10, -20, -10, -10, -5, -5, -10, -10, -20,
+                -20, -10, -10, -5, -5, -10, -10, -20, //
+                -10,   0,   0,  0,  0,   0,   0, -10, //
+                -10,   0,   5,  5,  5,   5,   0, -10, //
+                 -5,   0,   5,  5,  5,   5,   0,  -5, //
+                  0,   0,   5,  5,  5,   5,   0,  -5, //
+                -10,   5,   5,  5,  5,   5,   0, -10, //
+                -10,   0,   5,  0,  0,   0,   0, -10, //
+                -20, -10, -10, -5, -5, -10, -10, -20, //
             ],
             king_middle_table: [
-                -30, -40, -40, -50, -50, -40, -40, -30, -30, -40, -40, -50, -50, -40, -40, -30,
-                -30, -40, -40, -50, -50, -40, -40, -30, -30, -40, -40, -50, -50, -40, -40, -30,
-                -20, -30, -30, -40, -40, -30, -30, -20, -10, -20, -20, -20, -20, -20, -20, -10, 20,
-                20, 0, 0, 0, 0, 20, 20, 20, 30, 10, 0, 0, 10, 30, 20,
+                -30, -40, -40, -50, -50, -40, -40, -30, //
+                -30, -40, -40, -50, -50, -40, -40, -30, //
+                -30, -40, -40, -50, -50, -40, -40, -30, //
+                -30, -40, -40, -50, -50, -40, -40, -30, //
+                -20, -30, -30, -40, -40, -30, -30, -20, //
+                -10, -20, -20, -20, -20, -20, -20, -10, //
+                 20,  20,   0,   0,   0,   0,  20,  20, //
+                 20,  30,  10,   0,   0,  10,  30,  20, //
             ],
             king_end_table: [
-                -50, -40, -30, -20, -20, -30, -40, -50, -30, -20, -10, 0, 0, -10, -20, -30, -30,
-                -10, 20, 30, 30, 20, -10, -30, -30, -10, 30, 40, 40, 30, -10, -30, -30, -10, 30,
-                40, 40, 30, -10, -30, -30, -10, 20, 30, 30, 20, -10, -30, -30, -30, 0, 0, 0, 0,
-                -30, -30, -50, -30, -30, -30, -30, -30, -30, -50,
+                -50, -40, -30, -20, -20, -30, -40, -50, //
+                -30, -20, -10,   0,   0, -10, -20, -30, //
+                -30, -10,  20,  30,  30,  20, -10, -30, //
+                -30, -10,  30,  40,  40,  30, -10, -30, //
+                -30, -10,  30,  40,  40,  30, -10, -30, //
+                -30, -10,  20,  30,  30,  20, -10, -30, //
+                -30, -30,   0,   0,   0,   0, -30, -30, //
+                -50, -30, -30, -30, -30, -30, -30, -50, //
             ],
         }
     }
@@ -83,7 +110,7 @@ impl Eval {
         let index = if piece_type.is_black() {
             index
         } else {
-            63 - index
+            index ^ 56
         };
         let s = match ((*piece_type).try_into().unwrap(), end_game) {
             (PieceType::Pawn, _) => self.pawn_table[index],
@@ -135,13 +162,13 @@ impl Eval {
             && (black_queen == 0 || black_at_most_one_minor_piece)
     }
 
-    pub fn eval(&self, board: &Board, side: &Side) -> i32 {
+    pub fn eval(&self, board: &Board) -> i32 {
         let end_game = self.end_game(board);
         let mut s: i32 = 0;
         for piece_type in COLORED_PIECE_TYPES {
             for i in BitIter::from(board.get_piece_mask(piece_type)) {
-                s += self.piece_value(&piece_type, side)
-                    + self.piece_square_table(i, &piece_type, side, end_game);
+                s += self.piece_value(&piece_type, &board.get_turn())
+                    + self.piece_square_table(i, &piece_type, &board.get_turn(), end_game);
             }
         }
 
@@ -168,7 +195,46 @@ mod tests {
     fn test_eval_initial_position_evals_to_zero() -> Result<()> {
         let eval = Eval::new();
 
-        assert_that!(eval.eval(&Board::from_basic_board(), &Side::White), eq(0));
+        assert_that!(eval.eval(&Board::from_basic_board()), eq(0));
+
+        Ok(())
+    }
+
+    #[gtest]
+    fn test_eval_white_pawn_e2() -> Result<()> {
+        let board = BoardBuilder::new()
+            .with_piece("e2", ColoredPieceType::WhitePawn)
+            .build();
+
+        let eval = Eval::new();
+
+        assert_that!(eval.eval(&board), eq(80));
+
+        Ok(())
+    }
+
+    #[gtest]
+    fn test_eval_black_pawn_e2() -> Result<()> {
+        let board = BoardBuilder::new()
+            .with_piece("e2", ColoredPieceType::BlackPawn)
+            .build();
+
+        let eval = Eval::new();
+
+        assert_that!(eval.eval(&board), eq(-150));
+
+        Ok(())
+    }
+
+    #[gtest]
+    fn test_eval_white_knight_b1() -> Result<()> {
+        let board = BoardBuilder::new()
+            .with_piece("b1", ColoredPieceType::WhiteKnight)
+            .build();
+
+        let eval = Eval::new();
+
+        assert_that!(eval.eval(&board), eq(280));
 
         Ok(())
     }
@@ -177,12 +243,18 @@ mod tests {
     fn test_eval_initial_white_pawn_moves() -> Result<()> {
         let basic_board_builder = BoardBuilder::new().with_basic_board();
 
-        let e2e4 = basic_board_builder.with_move(&mv!("e2e4")?)?.build();
-        let h2h4 = basic_board_builder.with_move(&mv!("h2h4")?)?.build();
+        let e2e4 = basic_board_builder
+            .with_move(&mv!("e2e4")?)?
+            .with_turn(Side::White)
+            .build();
+        let h2h4 = basic_board_builder
+            .with_move(&mv!("h2h4")?)?
+            .with_turn(Side::White)
+            .build();
 
         let eval = Eval::new();
-        let e2e4_eval = eval.eval(&e2e4, &Side::White);
-        let h2h4_eval = eval.eval(&h2h4, &Side::White);
+        let e2e4_eval = eval.eval(&e2e4);
+        let h2h4_eval = eval.eval(&h2h4);
 
         assert_that!(e2e4_eval, gt(0));
         assert_that!(e2e4_eval, gt(h2h4_eval));
@@ -196,12 +268,18 @@ mod tests {
             .with_basic_board()
             .with_move(&mv!("e2e4")?)?;
 
-        let e7e5 = basic_board_builder.with_move(&mv!("e7e5")?)?.build();
-        let h7h5 = basic_board_builder.with_move(&mv!("h7h5")?)?.build();
+        let e7e5 = basic_board_builder
+            .with_move(&mv!("e7e5")?)?
+            .with_turn(Side::Black)
+            .build();
+        let h7h5 = basic_board_builder
+            .with_move(&mv!("h7h5")?)?
+            .with_turn(Side::Black)
+            .build();
 
         let eval = Eval::new();
-        let e7e5_eval = eval.eval(&e7e5, &Side::Black);
-        let h7h5_eval = eval.eval(&h7h5, &Side::Black);
+        let e7e5_eval = eval.eval(&e7e5);
+        let h7h5_eval = eval.eval(&h7h5);
 
         assert_that!(e7e5_eval, eq(0));
         assert_that!(e7e5_eval, gt(h7h5_eval));
@@ -210,19 +288,31 @@ mod tests {
     }
 
     #[gtest]
-    fn test_center_pawn_better_than_initial_position_pawn() -> Result<()> {
+    fn test_eval_center_pawn_better_than_initial_position_pawn() -> Result<()> {
         let eval = Eval::new();
 
         let initial_position_pawn = BoardBuilder::new()
             .with_piece("e2", ColoredPieceType::WhitePawn)
             .build();
-        let initial_position_pawn_eval = eval.eval(&initial_position_pawn, &Side::White);
+        let initial_position_pawn_eval = eval.eval(&initial_position_pawn);
         let center_pawn = BoardBuilder::new()
             .with_piece("e4", ColoredPieceType::WhitePawn)
             .build();
-        let center_pawn_eval = eval.eval(&center_pawn, &Side::White);
+        let center_pawn_eval = eval.eval(&center_pawn);
 
         assert_that!(center_pawn_eval, gt(initial_position_pawn_eval));
+
+        Ok(())
+    }
+
+    #[gtest]
+    fn test_eval_mixed_position() -> Result<()> {
+        let eval = Eval::new();
+
+        let board = Board::from_fen("rnbqk1nr/pppp1ppp/8/4p3/4P3/8/PPPbNPPP/RNBQKB1R w KQkq - 0 1")
+            .unwrap();
+
+        assert_that!(eval.eval(&board), eq(-45));
 
         Ok(())
     }
