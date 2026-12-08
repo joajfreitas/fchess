@@ -129,10 +129,7 @@ impl Search {
         let mut lower = lower;
 
         if node.depth == max_depth {
-            return Some((
-                node.clone(),
-                self.eval.eval(&node.board, &node.board.get_turn()),
-            ));
+            return Some((node.clone(), self.eval.eval(&node.board)));
         }
 
         for mov in self
@@ -184,10 +181,7 @@ impl Search {
         let mut upper = upper;
 
         if node.depth == max_depth {
-            return Some((
-                node.clone(),
-                -self.eval.eval(&node.board, &node.board.get_turn()),
-            ));
+            return Some((node.clone(), -self.eval.eval(&node.board)));
         }
 
         for mov in self
